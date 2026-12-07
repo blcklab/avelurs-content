@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "japaneseName": "アヴェルス",
+    "brandDescription": "AVELURS",
+    "brandHomeLabel": "Avelurs — back to top",
+    "terminalName": "Avelurs"
+  },
+  "hero": {
+    "kicker": "AVELURS TINIO · BILLY",
+    "greeting": "Hi, I'm",
+    "displayName": "AVELURS TINIO",
+    "roles": [
+      "Computer Scientist",
+      "Software Engineer",
+      "the Founder of BLCK LAB",
+      "Full Stack Independent Developer"
+    ],
+    "stories": [
+      "I’m a computer scientist and software engineer working across the stack, with a particular interest in the underlying systems, architecture, and algorithms that make software work.",
+      "I build software, developer tools, and graphics projects. I enjoy exploring how things work beneath the surface and turning complex ideas into simple, well-crafted solutions.",
+      "I’m a technology philosopher, driven by curiosity, fueled by science, and fascinated by the endless possibilities of software. Ten billion percent!",
+      "A scientist at heart. An engineer by choice. An inventor by nature.",
+      "A self-proclaimed technology philosopher, experimenting with the boundaries of software and reality.",
+      "Everything is worth understanding, and anything worth understanding is worth building.",
+      "Science is my curiosity, engineering is my craft, and technology is my playground."
+    ],
+    "storyDurationMs": 7200,
+    "moreInfoLabel": "More info",
+    "actions": {
+      "work": {
+        "label": "Explore the lab",
+        "href": "#open-source",
+        "arrow": "↘"
+      },
+      "github": {
+        "label": "GitHub",
+        "href": "https://github.com/blcklab",
+        "arrow": "↗"
+      },
+      "world": {
+        "label": "Explore 3D",
+        "href": "https://anyo-world-loader.vercel.app/?registryRoot=https%3A%2F%2F127.0.0.1%3A4174%2F&fullscreen=true"
+      }
+    },
+    "avatar": {
+      "model": "assets/avatars/avelurs.vrm",
+      "framing": {
+        "preset": "portrait",
+        "coverage": 0.74,
+        "offsetY": 0,
+        "responsive": true
+      },
+      "view": {
+        "preset": "front",
+        "elevation": -0.035
+      },
+      "animations": [
+        {
+          "id": "full-body",
+          "label": "Show full body",
+          "src": "assets/animations/full-body.vrma"
+        },
+        {
+          "id": "peace",
+          "label": "Peace sign",
+          "src": "assets/animations/peace.vrma"
+        },
+        {
+          "id": "shoot",
+          "label": "Shoot",
+          "src": "assets/animations/shoot.vrma"
+        },
+        {
+          "id": "spin",
+          "label": "Spin",
+          "src": "assets/animations/spin.vrma"
+        },
+        {
+          "id": "pose",
+          "label": "Model pose",
+          "src": "assets/animations/model-pose.vrma"
+        },
+        {
+          "id": "squat",
+          "label": "Squat",
+          "src": "assets/animations/squat.vrma"
+        }
+      ]
+    }
+  },
+  "openSource": {
+    "title": "My craft",
+    "intro": "Tools, experiments, and a few ideas that went further than I planned.",
+    "signature": "This is the choice of BLCK LAB.",
+    "defaultProject": "@blcklab/sekai64"
+  },
+  "about": {
+    "markdown": "about.md"
+  },
+  "projects": [
+    {
+      "symbol": "An",
+      "name": "Anyo",
+      "packageName": "@blcklab/anyo",
+      "category": "Spatial world runtime",
+      "description": "A renderer-independent JSON world runtime for the web.",
+      "tags": [
+        "3D worlds",
+        "JSON",
+        "Runtime"
+      ],
+      "family": "Worlds",
+      "accent": "70 172 150",
+      "sourceUrl": "https://github.com/blcklab/anyo",
+      "artwork": "projects/artwork/anyo.webp",
+      "screenshots": [
+        {
+          "src": "projects/anyo/cover.webp",
+          "alt": "Anyo world runtime playground",
+          "caption": "Anyo world runtime playground"
+        }
+      ],
+      "video": {
+        "src": "projects/anyo/demo.mp4",
+        "poster": "projects/anyo/cover.webp",
+        "cover": true,
+        "fit": "contain"
+      }
+    },
+    {
+      "symbol": "Sk",
+      "name": "Sekai64",
+      "packageName": "@blcklab/sekai64",
+      "category": "Rendering engine",
+      "description": "A modular WebGPU/WebGL2 TypeScript renderer for interactive 3D applications, glTF/GLB content, VRM characters, large scenes, media surfaces, and optional WebXR.",
+      "tags": [
+        "WebGPU",
+        "WebGL2",
+        "TypeScript"
+      ],
+      "family": "Graphics",
+      "accent": "129 134 225",
+      "sourceUrl": "https://github.com/blcklab/sekai64",
+      "artwork": "projects/artwork/sekai64.webp",
+      "screenshots": [
+        {
+          "src": "projects/sekai64/cover.webp",
+          "alt": "Sekai64 geometry and materials gallery",
+          "caption": "Sekai64 geometry and materials gallery"
+        }
+      ],
+      "video": {
+        "src": "projects/sekai64/demo.mp4",
+        "poster": "projects/sekai64/cover.webp",
+        "cover": true,
+        "fit": "contain"
+      }
+    },
+    {
+      "symbol": "Pa",
+      "name": "Panulats",
+      "packageName": "@blcklab/panulat",
+      "category": "PHP framework",
+      "description": "Panulat is a modular, lightweight PHP framework for building clean REST APIs and API-first applications. It was created to keep API development as simple and focused as possible.",
+      "tags": [
+        "PHP",
+        "REST APIs",
+        "Framework"
+      ],
+      "family": "Developer tools",
+      "accent": "145 127 181",
+      "sourceUrl": "https://github.com/blcklab/panulat",
+      "artwork": "projects/artwork/panulat.webp",
+      "screenshots": []
+    },
+    {
+      "symbol": "Yu",
+      "name": "Yuirinx",
+      "packageName": "@blcklab/yuirinx",
+      "category": "Syntax highlighter",
+      "description": "A lightweight, synchronous syntax highlighter for modern JavaScript and TypeScript applications.",
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "Syntax highlighting"
+      ],
+      "family": "Developer tools",
+      "accent": "222 100 164",
+      "sourceUrl": "https://github.com/blcklab/yuirinx",
+      "artwork": "projects/artwork/yuirinx.webp",
+      "screenshots": [
+        {
+          "src": "projects/yuirinx/cover.webp",
+          "alt": "Yuirinx syntax highlighting examples",
+          "caption": "Yuirinx syntax highlighting examples"
+        }
+      ]
+    },
+    {
+      "symbol": "Ed",
+      "name": "EdenCSS",
+      "packageName": "@blcklab/edencss",
+      "category": "CSS utility system",
+      "description": "EdenCSS is a lightweight, mobile-first CSS utility system for building clean, modern web interfaces.",
+      "tags": [
+        "CSS",
+        "Mobile-first",
+        "UI"
+      ],
+      "family": "Interface",
+      "accent": "137 190 78",
+      "sourceUrl": "https://github.com/blcklab/edencss",
+      "artwork": "projects/artwork/edencss.webp",
+      "screenshots": []
+    },
+    {
+      "symbol": "Ki",
+      "name": "Kireix",
+      "packageName": "@blcklab/kireix",
+      "category": "Theme engine",
+      "description": "Kireix is a production-ready, framework-agnostic theme engine for applications, documentation sites, component libraries, and static websites.",
+      "tags": [
+        "Themes",
+        "Framework-agnostic",
+        "Design systems"
+      ],
+      "family": "Interface",
+      "accent": "133 126 222",
+      "sourceUrl": "https://github.com/blcklab/kireix",
+      "artwork": "projects/artwork/kireix.webp",
+      "screenshots": []
+    },
+    {
+      "symbol": "Fr",
+      "name": "Freedom",
+      "packageName": "@blcklab/freedom",
+      "category": "DOM window engine",
+      "description": "A lightweight, framework-agnostic DOM window engine for draggable, resizable, and dockable UI.",
+      "tags": [
+        "DOM",
+        "Drag and resize",
+        "Docking"
+      ],
+      "family": "Interface",
+      "accent": "227 69 87",
+      "sourceUrl": "https://github.com/blcklab/freedom",
+      "artwork": "projects/artwork/freedom.webp",
+      "screenshots": [
+        {
+          "src": "projects/freedom/cover.webp",
+          "alt": "Freedom draggable window demonstration",
+          "caption": "Freedom draggable window demonstration"
+        }
+      ]
+    },
+    {
+      "symbol": "He",
+      "name": "Helios",
+      "packageName": "@blcklab/helios",
+      "category": "Solar modeling",
+      "description": "A lightweight JavaScript library for deterministic solar modeling in real-time graphics and simulation. Helios calculates precise sun positions, solar events, and derived lighting conditions from geographic coordinates and time. Built as a zero-dependency computation layer for Three.js, Babylon.js, WebGL, and modern edge runtimes. Pure, stateless, and framework-agnostic.",
+      "tags": [
+        "Solar data",
+        "Simulation",
+        "JavaScript"
+      ],
+      "family": "Astronomy",
+      "accent": "231 173 28",
+      "sourceUrl": "https://github.com/blcklab/helios",
+      "artwork": "projects/artwork/helios.webp",
+      "screenshots": [
+        {
+          "src": "projects/helios/cover.webp",
+          "alt": "Sun position in the Celestial showcase",
+          "caption": "Sun position in the Celestial showcase"
+        }
+      ],
+      "video": {
+        "src": "projects/helios/demo.mp4",
+        "poster": "projects/helios/cover.webp",
+        "cover": false,
+        "fit": "contain"
+      }
+    },
+    {
+      "symbol": "Po",
+      "name": "Porma",
+      "packageName": "@blcklab/porma",
+      "category": "Frontend framework",
+      "description": "Porma is a lightweight frontend framework for building interfaces with .blck components, fine-grained reactivity, and direct DOM updates.",
+      "tags": [
+        "Components",
+        "Reactivity",
+        "DOM"
+      ],
+      "family": "Developer tools",
+      "accent": "140 126 169",
+      "sourceUrl": "https://github.com/blcklab/porma",
+      "artwork": "projects/artwork/porma.webp",
+      "screenshots": []
+    },
+    {
+      "symbol": "Sx",
+      "name": "SiriusX",
+      "packageName": "@blcklab/siriusx",
+      "category": "Astronomy platform",
+      "description": "A zero-runtime-dependency TypeScript astronomy platform for real star catalogs, observer-based astrometry, observation planning, Solar System ephemerides, and optional renderers.",
+      "tags": [
+        "Astronomy",
+        "Astrometry",
+        "TypeScript"
+      ],
+      "family": "Astronomy",
+      "accent": "161 175 211",
+      "sourceUrl": "https://github.com/blcklab/siriusx",
+      "artwork": "projects/artwork/siriusx.webp",
+      "screenshots": [
+        {
+          "src": "projects/siriusx/cover.webp",
+          "alt": "SiriusX stars and constellations in Celestial",
+          "caption": "SiriusX stars and constellations in Celestial"
+        }
+      ],
+      "video": {
+        "src": "projects/siriusx/demo.mp4",
+        "poster": "projects/siriusx/cover.webp",
+        "cover": true,
+        "fit": "contain"
+      }
+    },
+    {
+      "symbol": "Px",
+      "name": "Pxlrei",
+      "packageName": "@blcklab/pxlrei",
+      "category": "Text-to-pixel engine",
+      "description": "A dependency-free text-to-pixel engine for JavaScript and TypeScript.",
+      "tags": [
+        "Pixel art",
+        "Text",
+        "TypeScript"
+      ],
+      "family": "Graphics",
+      "accent": "176 137 227",
+      "sourceUrl": "https://github.com/blcklab/pxlrei",
+      "artwork": "projects/artwork/pxlrei.webp",
+      "screenshots": [
+        {
+          "src": "projects/pxlrei/cover.webp",
+          "alt": "Pxlrei Unicode pixel typography demo",
+          "caption": "Pxlrei Unicode pixel typography demo"
+        },
+        {
+          "src": "projects/pxlrei/feature-01.webp",
+          "alt": "Pxlrei pixel text playground",
+          "caption": "Pxlrei pixel text playground"
+        }
+      ]
+    },
+    {
+      "symbol": "Su",
+      "name": "SumiJS",
+      "packageName": "@blcklab/sumijs",
+      "category": "ASCII toolkit",
+      "description": "A lightweight ASCII art toolkit for text, images, terminals, HTML, SVG, and JSON.",
+      "tags": [
+        "ASCII",
+        "SVG",
+        "JSON"
+      ],
+      "family": "Graphics",
+      "accent": "166 140 224",
+      "sourceUrl": "https://github.com/blcklab/sumijs",
+      "artwork": "projects/artwork/sumijs.webp",
+      "screenshots": [
+        {
+          "src": "projects/sumijs/cover.webp",
+          "alt": "SumiJS ASCII toolkit playground",
+          "caption": "SumiJS ASCII toolkit playground"
+        }
+      ]
+    },
+    {
+      "symbol": "Av",
+      "name": "Anyo Avatar Viewer",
+      "packageName": "@blcklab/anyo-avatar-viewer",
+      "category": "Avatar viewer",
+      "description": "Framework-independent avatar viewer core for VRM/GLB models, VRMA and glTF animation, expressions, look-at, camera navigation, high-quality Sekai64 rendering, and browser recovery.",
+      "tags": [
+        "VRM",
+        "VRMA",
+        "Sekai64"
+      ],
+      "family": "Worlds",
+      "accent": "169 158 224",
+      "sourceUrl": "https://github.com/blcklab/anyo-avatar-viewer",
+      "artwork": "projects/artwork/anyo-avatar-viewer.webp",
+      "screenshots": []
+    },
+    {
+      "symbol": "Br",
+      "name": "Bridge",
+      "packageName": "@blcklab/bridge",
+      "category": "Web terminal",
+      "description": "A powerful user tool for modern web applications.",
+      "tags": [
+        "Terminal UI",
+        "Developer tools"
+      ],
+      "family": "Developer tools",
+      "accent": "143 151 204",
+      "sourceUrl": "https://github.com/blcklab/bridge",
+      "artwork": "projects/artwork/bridge.webp",
+      "screenshots": []
+    },
+    {
+      "symbol": "Qy",
+      "name": "Qrypt",
+      "packageName": "@blcklab/qrypt",
+      "category": "QR code toolkit",
+      "description": "Qrypt is a TypeScript QR code toolkit for web and Node.js applications. Create QR codes, style them, export SVG or PNG, decode an image, or work with signed QR payloads—all without runtime npm dependencies or framework lock-in.",
+      "tags": [
+        "QR codes",
+        "TypeScript",
+        "SVG"
+      ],
+      "family": "Developer tools",
+      "accent": "70 166 151",
+      "sourceUrl": "https://github.com/blcklab/qrypt",
+      "artwork": "projects/artwork/qrypt.webp",
+      "screenshots": [
+        {
+          "src": "projects/qrypt/cover.webp",
+          "alt": "Qrypt QR code generator",
+          "caption": "Qrypt QR code generator"
+        }
+      ]
+    },
+    {
+      "symbol": "Om",
+      "name": "OmniMatrix",
+      "packageName": "@blcklab/omnimatrix",
+      "category": "Optical codes",
+      "description": "OmniMatrix turns data into circular, multicolor optical codes. Use it for a short link, a file, or a larger transfer made of several symbols.",
+      "tags": [
+        "Optical codes",
+        "Data transfer"
+      ],
+      "family": "Developer tools",
+      "accent": "52 188 215",
+      "sourceUrl": "https://github.com/blcklab/omnimatrix",
+      "artwork": "projects/artwork/omnimatrix.webp",
+      "screenshots": [
+        {
+          "src": "projects/omnimatrix/cover.webp",
+          "alt": "OmniMatrix circular optical code playground",
+          "caption": "OmniMatrix circular optical code playground"
+        }
+      ]
+    },
+    {
+      "symbol": "So",
+      "name": "Solis",
+      "packageName": "@blcklab/solis",
+      "category": "Lighting library",
+      "description": "Solis is a small, framework-agnostic lighting library for JavaScript and TypeScript.",
+      "tags": [
+        "Lighting",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "family": "Graphics",
+      "accent": "224 180 53",
+      "sourceUrl": "https://github.com/blcklab/solis",
+      "artwork": "projects/artwork/solis.webp",
+      "screenshots": [
+        {
+          "src": "projects/solis/cover.webp",
+          "alt": "Solis environmental lighting showcase",
+          "caption": "Solis environmental lighting showcase"
+        },
+        {
+          "src": "projects/solis/feature-01.webp",
+          "alt": "Solis phase configuration",
+          "caption": "Solis phase configuration"
+        }
+      ]
+    },
+    {
+      "symbol": "Te",
+      "name": "Tessiox",
+      "packageName": "@blcklab/tessiox",
+      "category": "Visual collection library",
+      "description": "Beautiful tiles. Any collection. Your design. Tessiox is a data-driven visual collection library for plain JavaScript and TypeScript. Use one standalone identity tile, a responsive grid of tiles, or an interactive catalogue with search, categories and previews. Bring your own data and style it your way—no framework required.",
+      "tags": [
+        "Tiles",
+        "Collections",
+        "TypeScript"
+      ],
+      "family": "Interface",
+      "accent": "0 174 117",
+      "sourceUrl": "https://github.com/blcklab/tessiox",
+      "artwork": "projects/artwork/tessiox.webp",
+      "screenshots": [
+        {
+          "src": "projects/tessiox/cover.webp",
+          "alt": "Tessiox periodic table demonstration",
+          "caption": "Tessiox periodic table demonstration"
+        }
+      ]
+    },
+    {
+      "symbol": "Kn",
+      "name": "Kineox",
+      "packageName": "@blcklab/kineox",
+      "category": "Video library",
+      "description": "Kineox is a lightweight TypeScript library for video playback and cinematic product demos. Use the ready-made Player, show a video beautifully with Showcase, or build your own interface on the headless Core. No React, Vue, or other framework is required.",
+      "tags": [
+        "Video",
+        "Player",
+        "TypeScript"
+      ],
+      "family": "Interface",
+      "accent": "157 150 225",
+      "sourceUrl": "https://github.com/blcklab/kineox",
+      "artwork": "projects/artwork/kineox.webp",
+      "screenshots": []
+    },
+    {
+      "symbol": "Gr",
+      "name": "Grapheox",
+      "packageName": "@blcklab/grapheox",
+      "category": "Charting library",
+      "description": "Data, beautifully understood. Grapheox is a TypeScript charting library for dashboards, scientific plots, financial data, and interactive visualizations. Start with one chart, layer multiple series, or explore live data. It works in vanilla JavaScript or TypeScript: no React or Vue required.",
+      "tags": [
+        "Charts",
+        "Visualization",
+        "TypeScript"
+      ],
+      "family": "Graphics",
+      "accent": "105 185 191",
+      "sourceUrl": "https://github.com/blcklab/grapheox",
+      "artwork": "projects/artwork/grapheox.webp",
+      "screenshots": [
+        {
+          "src": "projects/grapheox/cover.webp",
+          "alt": "Grapheox line and doughnut chart playground",
+          "caption": "Grapheox line and doughnut chart playground"
+        },
+        {
+          "src": "projects/grapheox/feature-01.webp",
+          "alt": "Grapheox radial chart demonstration",
+          "caption": "Grapheox radial chart demonstration"
+        }
+      ]
+    },
+    {
+      "symbol": "Rg",
+      "name": "RGBKun",
+      "packageName": "@blcklab/rgbkun",
+      "category": "RGB lighting",
+      "description": "Beautiful RGB lighting for the web, without the extra weight. RGBKun adds flowing lightbars, animated borders, soft glow, ambient gradients, and colorful text to ordinary HTML elements. It is written in TypeScript, works in plain JavaScript, and has zero runtime dependencies. No framework is required.",
+      "tags": [
+        "RGB lighting",
+        "Animation",
+        "TypeScript"
+      ],
+      "family": "Interface",
+      "accent": "35 182 222",
+      "sourceUrl": "https://github.com/blcklab/rgbkun",
+      "artwork": "projects/artwork/rgbkun.webp",
+      "screenshots": [
+        {
+          "src": "projects/rgbkun/cover.webp",
+          "alt": "RGBKun lighting effects showcase",
+          "caption": "RGBKun lighting effects showcase"
+        }
+      ]
+    },
+    {
+      "symbol": "Ne",
+      "name": "Neirox",
+      "packageName": "@blcklab/neirox",
+      "category": "Music player",
+      "description": "A small, framework-agnostic music player for the web.",
+      "tags": [
+        "Audio",
+        "Music",
+        "Web"
+      ],
+      "family": "Interface",
+      "accent": "183 141 226",
+      "sourceUrl": "https://github.com/blcklab/neirox",
+      "artwork": "projects/artwork/neirox.webp",
+      "screenshots": []
+    },
+    {
+      "symbol": "Na",
+      "name": "Naviox",
+      "packageName": "@blcklab/naviox",
+      "category": "Command palette engine",
+      "description": "Search, commands, and navigation for any JavaScript app. Naviox is a small, headless TypeScript engine. It helps you build command palettes, searchable menus, quick switchers, and action-driven navigation without choosing a UI framework for you.",
+      "tags": [
+        "Navigation",
+        "Commands",
+        "TypeScript"
+      ],
+      "family": "Interface",
+      "accent": "120 108 231",
+      "sourceUrl": "https://github.com/blcklab/naviox",
+      "artwork": "projects/artwork/naviox.webp",
+      "screenshots": [
+        {
+          "src": "projects/naviox/cover.webp",
+          "alt": "Naviox command palette",
+          "caption": "Naviox command palette"
+        }
+      ]
+    },
+    {
+      "symbol": "Lu",
+      "name": "Luna",
+      "packageName": "@blcklab/luna",
+      "category": "Lunar calculations",
+      "description": "A JavaScript/TypeScript library for lunar calculations. @blcklab/luna provides moon position, direction vectors, phase, illumination, rise/set times, and tide estimates based on observer coordinates and time.",
+      "tags": [
+        "Astronomy",
+        "Moon data",
+        "TypeScript"
+      ],
+      "family": "Astronomy",
+      "accent": "182 172 222",
+      "sourceUrl": "https://github.com/blcklab/luna",
+      "artwork": "projects/artwork/luna.webp",
+      "screenshots": [
+        {
+          "src": "projects/luna/cover.webp",
+          "alt": "Moon position in the Celestial showcase",
+          "caption": "Moon position in the Celestial showcase"
+        }
+      ],
+      "video": {
+        "src": "projects/luna/demo.mp4",
+        "poster": "projects/luna/cover.webp",
+        "cover": false,
+        "fit": "contain"
+      }
+    },
+    {
+      "symbol": "Ce",
+      "name": "Celestial",
+      "packageName": "celestial",
+      "category": "Astronomy showcase",
+      "description": "An astronomy showcase website bringing together Luna, Helios, and SiriusX to explore the Moon, Sun, and stars.",
+      "tags": [
+        "Luna",
+        "Helios",
+        "SiriusX"
+      ],
+      "family": "Astronomy",
+      "accent": "177 162 222",
+      "artwork": "projects/artwork/celestial.webp",
+      "screenshots": [
+        {
+          "src": "projects/helios/cover.webp",
+          "alt": "Sun position in the Celestial showcase",
+          "caption": "Sun position in the Celestial showcase"
+        },
+        {
+          "src": "projects/luna/cover.webp",
+          "alt": "Moon position in the Celestial showcase",
+          "caption": "Moon position in the Celestial showcase"
+        },
+        {
+          "src": "projects/siriusx/cover.webp",
+          "alt": "SiriusX stars and constellations in Celestial",
+          "caption": "SiriusX stars and constellations in Celestial"
+        }
+      ],
+      "video": {
+        "src": "projects/helios/demo.mp4",
+        "poster": "projects/helios/cover.webp",
+        "cover": true,
+        "fit": "contain"
+      }
+    },
+    {
+      "symbol": "Pr",
+      "name": "Principia",
+      "packageName": "principia",
+      "category": "Documentation website",
+      "description": "A mad scientist’s love letter to software. The official BLCK LAB documentation site, bringing project documentation and interactive playgrounds together.",
+      "tags": [
+        "Documentation",
+        "Playground",
+        "BLCK LAB"
+      ],
+      "family": "Developer tools",
+      "accent": "157 157 170",
+      "sourceUrl": "https://github.com/blcklab/create-principia",
+      "siteUrl": "https://principia.blcklab.vercel.app/",
+      "artwork": "projects/artwork/principia.webp",
+      "screenshots": [
+        {
+          "src": "projects/principia/cover.webp",
+          "alt": "Principia documentation homepage",
+          "caption": "Principia documentation homepage"
+        }
+      ]
+    },
+    {
+      "symbol": "Wl",
+      "name": "Anyo World Loader",
+      "packageName": "anyo-world-loader",
+      "category": "World showcase",
+      "description": "A web experience for loading and exploring interactive 3D worlds built with Anyo.",
+      "tags": [
+        "Anyo",
+        "3D worlds",
+        "Web"
+      ],
+      "family": "Worlds",
+      "accent": "44 171 222",
+      "siteUrl": "https://anyo-world-loader.vercel.app/",
+      "artwork": "projects/artwork/anyo-world-loader.webp",
+      "screenshots": [
+        {
+          "src": "projects/anyo-world-loader/cover.webp",
+          "alt": "Aeternum Museum in Anyo World Loader (video frame)",
+          "caption": "Aeternum Museum in Anyo World Loader (video frame)"
+        }
+      ],
+      "video": {
+        "src": "projects/anyo-world-loader/demo.mp4",
+        "poster": "projects/anyo-world-loader/cover.webp",
+        "cover": true,
+        "fit": "contain"
+      }
+    }
+  ],
+  "projectsPerPage": 12,
+  "tessiox": {
+    "desktopColumns": 4,
+    "mobileColumns": 3,
+    "smallMobileColumns": 2,
+    "minTilePx": 88,
+    "mobileMinTilePx": 76,
+    "gapPx": 7,
+    "mobileGapPx": 8
+  },
+  "navigation": {
+    "items": [
+      {
+        "id": "open-source",
+        "label": "Open Source",
+        "icon": "layers"
+      },
+      {
+        "id": "contact",
+        "label": "Contact",
+        "icon": "mail"
+      }
+    ],
+    "commands": [
+      {
+        "name": "home",
+        "description": "Go to the hero",
+        "action": "scroll",
+        "target": "home"
+      },
+      {
+        "name": "opensource",
+        "description": "Go to open source work",
+        "action": "scroll",
+        "target": "open-source"
+      },
+      {
+        "name": "contact",
+        "description": "Go to contact",
+        "action": "scroll",
+        "target": "contact"
+      },
+      {
+        "name": "now",
+        "description": "Return the sky to live time",
+        "action": "live"
+      },
+      {
+        "name": "sunset",
+        "description": "Jump to sunset on the selected date",
+        "action": "sunset"
+      },
+      {
+        "name": "moonrise",
+        "description": "Jump to moonrise on the selected date",
+        "action": "moonrise"
+      }
+    ]
+  },
+  "footer": {
+    "element": {
+      "id": "blcklab-final",
+      "number": "∞",
+      "symbol": "Bl",
+      "label": "BLCKLAB",
+      "description": "Built from curiosity.",
+      "tags": [
+        "independent",
+        "open source"
+      ]
+    },
+    "heading": {
+      "first": "Operation",
+      "second": "Skuld."
+    },
+    "signoff": "El Psy Kongroo.",
+    "credit": "Let's connect.",
+    "sinceYear": "2018",
+    "signatureText": "Avelurs",
+    "signature": {
+      "src": "assets/signature/avelurs-signature.png",
+      "alt": "Handwritten signature of Avelurs Tinio"
+    },
+    "social": {
+      "x": "",
+      "github": "https://github.com/blcklab",
+      "npm": "https://www.npmjs.com/~okarin_lab",
+      "linkedin": "https://www.linkedin.com/in/avelurstinio/"
+    }
+  },
+  "catalogAuthority": "manifest"
+}

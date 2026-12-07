@@ -1,0 +1,33 @@
+name: Publish canonical profile README
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - README.md
+      - .github/workflows/sync-profile-readme.yml
+      - .github/scripts/publish-profile-readme.mjs
+      - .github/scripts/readme-model.mjs
+permissions:
+  contents: read
+concurrency:
+  group: publish-canonical-profile-readme
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Publish README only
+        run: node .github/scripts/publish-profile-readme.mjs
+        env:
+          PROFILE_TARGET: "blcklab/blcklab"
+          PROFILE_PUBLIC_BASE: "https://blcklab.github.io/portfolio-content/"
+          PROFILE_SYNC_TOKEN: ${{ secrets.PROFILE_SYNC_TOKEN }}

@@ -1,0 +1,12 @@
+{
+  "schema": "anyo-web-app@1",
+  "id": "blcklab-sign",
+  "title": "BLCKLAB lighting",
+  "entry": "./index.html",
+  "texture": {
+    "entry": "./texture.html",
+    "width": 1536,
+    "height": 576
+  },
+  "sharedState": "blcklab-lighting"
+}

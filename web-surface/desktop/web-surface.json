@@ -1,0 +1,12 @@
+{
+  "schema": "anyo-web-app@1",
+  "id": "desktop",
+  "title": "Avelurs — Profile",
+  "entry": "./index.html",
+  "popup": "premium-glass",
+  "texture": {
+    "entry": "./texture.html",
+    "width": 1280,
+    "height": 720
+  }
+}

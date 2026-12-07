@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Avelurs — physical desktop texture</title><script>
+// Anyo sandboxed-canvas protocol; draw the current root manifest.
+const protocol='anyo-sandboxed-texture@1';let token=null,canvas=document.createElement('canvas'),ctx=canvas.getContext('2d'),disposed=false;
+let manifest;const loaded=fetch(new URL('../../manifest.json',document.baseURI),{credentials:'omit',cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Content unavailable');return r.json()}).then(m=>{if(m.schemaVersion!==1||m.catalogAuthority!=='manifest'||!Array.isArray(m.projects))throw Error('Invalid manifest');manifest=m;});loaded.catch(()=>{});
+const send=(type,extra={},transfer=[])=>parent.postMessage({protocol,token,type,...extra},'*',transfer);
+function resize(w,h){canvas.width=Math.max(1,Math.min(1280,Number(w)||1280));canvas.height=Math.max(1,Math.min(720,Number(h)||720));}
+addEventListener('message',async e=>{const m=e.data;if(e.source!==parent||!m||m.protocol!==protocol||disposed)return;
+ if(m.type==='init'&&token===null&&typeof m.token==='string'){token=m.token;resize(m.width,m.height);try{await loaded;send('ready')}catch(err){send('error',{message:err.message})}return;}
+ if(token===null||m.token!==token)return;
+ if(m.type==='resize'){resize(m.width,m.height);return}if(m.type==='dispose'){disposed=true;return;}
+ if(m.type==='frame'&&Number.isInteger(m.requestId)){try{await loaded;if(disposed)return;ctx.fillStyle='#10131a';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.save();ctx.scale(canvas.width/1280,canvas.height/720);ctx.fillStyle='#a6adbd';ctx.font='24px system-ui';ctx.fillText(manifest.site.brandDescription+' / BLCK LAB',64,84);ctx.fillStyle='#f4f4f1';ctx.font='bold 56px system-ui';ctx.fillText(manifest.hero.displayName,64,190,1152);ctx.font='34px system-ui';ctx.fillText(manifest.openSource.title,64,310,1152);ctx.font='28px system-ui';ctx.fillText(manifest.projects.length+' projects',64,380);ctx.fillText(manifest.footer.heading.first+' '+manifest.footer.heading.second,64,620,1152);ctx.restore();const bitmap=await createImageBitmap(canvas);if(disposed){bitmap.close();return}send('frame',{requestId:m.requestId,bitmap},[bitmap]);}catch(err){send('error',{message:String(err)})}}
+});
+</script></html>

@@ -1,0 +1,10 @@
+{
+  "schema": "anyo-web-app@1",
+  "id": "observatory",
+  "title": "Rooftop observatory",
+  "entry": "./index.html",
+  "shortcut": {
+    "key": "KeyO",
+    "label": "Observatory"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "anyo-project@1",
+  "id": "skuld-world",
+  "title": "SKULD — Avelurs",
+  "world": "./world.anyo.json",
+  "directories": {
+    "assets": "./assets/"
+  },
+  "appearance": {
+  "popupDefaults": {
+    "preset": "terminal",
+    "backgroundBlur": false,
+    "backdropOpacity": 0
+  },
+  "popups": {
+    "character": {
+      "opacity": 0.65,
+      "border": false
+    },
+    "music": {
+      "opacity": 0.85
+    },
+    "graphics": {
+      "opacity": 0.65,
+      "border": false
+    }
+  }
+},
+  "capabilities": {
+    "webSurfaces": {
+      "directory": "./web-surface/"
+      
+    },
+    "avatars": {
+      "manifest": "./assets/avatars/avatars.json"
+    },
+    "animations": {
+      "manifest": "./assets/animations/animations.json"
+    },
+    "audio": {
+      "manifest": "./assets/audio/soundscapes.json"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "source": "blcklab-portfolio-v20.69/public/animations/vrma/",
+  "sha256": {
+    "full-body.vrma": "f45abc44800c647fa106537a2e31a84cb83b74cf3dd8a0ee71c6915f1555ac57",
+    "peace.vrma": "6f66b6b5c0214a7b825498050380ea43a3f782b5ea24ce46f7096acf15866d75",
+    "shoot.vrma": "c40c1a7b0dbcac5aa9582f45498474255e4b0ca5642a71ffaf43878c27bedf70",
+    "spin.vrma": "cc508712ca4db8833ffe982d2eecd427e9374a04c005db2a7a45775f0ca45586",
+    "model-pose.vrma": "a2c86633690e911cf935c5b8cae6553aea0445567f88c2861f7597fc1bf08af1",
+    "squat.vrma": "b0096525231e9f49947a6fad0295575b1c2bfbc33c042d07f125c7c2fbe88995",
+    "VRMA_MotionPack_LICENSE.txt": "a995f0aec2217e2667c8eded6d0bf2c68b7a37e9de5ef509eae397115020d8c5",
+    "idle.vrma": "84a886cee3e8b80e8cd79f2ee440a72f02da0e72fbee9de5f8d944c5e8c89d08",
+    "walk.vrma": "05392c4eddd6da2cced3a996e867c306e3400d7d953583de30f2b95cee20bb77",
+    "jump.vrma": "9014c648cb996390da027f66c471bc2e1dd486502150e7f8319db3b6687b8dab"
+  },
+  "museumSource": "aeternum-museum-1.0.0-release-prepared.zip / aeternum-museum/assets/animations/ (matched original author uploads)"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "anyo-web-app@1",
+  "id": "tessiox-wall",
+  "title": "My craft",
+  "entry": "./index.html",
+  "texture": {
+    "entry": "./texture.html",
+    "width": 1920,
+    "height": 1080
+  },
+  "shortcut": {
+    "key": "KeyP",
+    "label": "Portfolio"
+  }
+}

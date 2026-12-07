@@ -1,0 +1,46 @@
+{
+  "schema": "anyo-world-soundscapes@1",
+  "title": "Skuld — Soundscapes",
+  "autoplay": true,
+  "shuffle": true,
+  "visualizer": {
+    "enabled": true,
+    "type": "spectrum",
+    "intensity": 0.85,
+    "smoothing": 0.72,
+    "cors": true
+  },
+  "theme": {
+    "surface": "#181b20",
+    "raised": "#24282e",
+    "text": "#f1f2f4",
+    "muted": "#b1b8c2",
+    "accent": "#b9c7e4",
+    "border": "#39414d",
+    "track": "#343b47",
+    "playText": "#151920"
+  },
+  "tracks": [
+    {
+      "id": "moonlight-sonata",
+      "title": "Moonlight Sonata — I. Adagio sostenuto",
+      "artist": "Ludwig van Beethoven · Roel van Kuppevelt",
+      "file": "moonlight-sonata.mp3",
+      "license": "CC BY-NC 4.0",
+      "credit": "Performed by Roel van Kuppevelt; produced by Maarten Schellekens. Credit: www.classicals.de. Classicals.de © 2026.",
+      "description": "Piano Sonata No. 14, Op. 27 No. 2. Original MP3 unchanged. Sharing and adaptation permitted under the license.",
+      "rights": "Noncommercial only. Credit source, link license, indicate changes; no implied endorsement or additional legal/technical restrictions.",
+      "creditUrl": "https://www.classicals.de/",
+      "producerUrl": "https://freemusicarchive.org/music/maarten-schellekens/"
+    },
+    {
+      "id": "again-or3o",
+      "title": "Again — YUI cover",
+      "artist": "OR3O",
+      "soundcloudUrl": "https://soundcloud.com/user-436607290/again-yui-cover-or3o",
+      "credit": "YUI — original song; OR3O — cover (as identified by the supplied track link).",
+      "description": "Streamed through the official SoundCloud widget. No copy of the recording is included.",
+      "creditUrl": "https://soundcloud.com/user-436607290/again-yui-cover-or3o"
+    }
+  ]
+}

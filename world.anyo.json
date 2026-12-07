@@ -1,0 +1,9154 @@
+{
+  "$schema": "https://anyo.blcklab.dev/schemas/world-0.9.schema.json",
+  "version": "0.9",
+  "revision": 36,
+  "metadata": {
+    "id": "skuld-world",
+    "title": "SKULD — Avelurs",
+    "description": "A minimalist workspace lab pavilion under the stars, with continuous acoustic wall cladding, a first-floor patterned ceiling, custom ceiling fans, a transparent glass portfolio, the original AE86 Trueno beside the stair, and a genuine open front garage entrance."
+  },
+  "environment": {
+    "background": "#111727",
+    "ambientLight": {
+      "color": "#e3e6ff",
+      "intensity": 0.48
+    },
+    "lighting": {
+      "enabled": true,
+      "skyColor": "#c5c9ee",
+      "groundColor": "#53545f",
+      "diffuseIntensity": 0.48,
+      "specularIntensity": 0.38
+    },
+    "sun": {
+      "color": "#fff2e2",
+      "intensity": 1.05,
+      "position": [
+        -12,
+        25,
+        15
+      ],
+      "castShadow": true
+    },
+    "shadows": {
+      "enabled": true,
+      "mapSize": 2048,
+      "bias": 0.0008,
+      "normalBias": 0.015,
+      "softness": 1.5,
+      "cameraPadding": 2.5
+    },
+    "optimization": {
+      "staticBatching": true,
+      "staticBatchMinInstances": 3,
+      "cachedBounds": true,
+      "pipelineSorting": true,
+      "frustumCulling": true
+    },
+    "imageQuality": {
+      "dithering": true,
+      "maxAnisotropy": 8
+    },
+    "sky": {
+      "enabled": true,
+      "stars": {
+        "enabled": false
+      },
+      "width": 1536,
+      "height": 768,
+      "sunSize": 0.035,
+      "sunIntensity": 0,
+      "haze": 0.035,
+      "cloudCoverage": 0,
+      "cloudDensity": 0,
+      "seed": 14121
+    }
+  },
+  "exploration": {
+    "spawn": {
+      "position": [
+        0,
+        1.65,
+        2.6
+      ]
+    },
+    "pointerLock": true
+  },
+  "assets": {
+    "einstein": {
+      "type": "texture",
+      "format": "webp",
+      "src": "./assets/images/einstein.webp"
+    },
+    "ceilingFanBody": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/ceiling-fan-body.glb"
+    },
+    "ceilingFanRotor": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/ceiling-fan-rotor.glb"
+    },
+    "aircon": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/aircon.glb",
+      "scale": 1
+    },
+    "ae86Trueno": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/toyota_corolla_ae86_trueno.glb",
+      "scale": 0.45
+    },
+    "desk-oak": {
+      "type": "texture",
+      "format": "webp",
+      "src": "./assets/materials/natural-oak.webp"
+    },
+    "glass-formulas-left": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/images/white-math-doodles.png"
+    },
+    "cladding-back-interior-l1": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/cladding-back-interior-l1.glb"
+    },
+    "cladding-right-interior-l1": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/cladding-right-interior-l1.glb"
+    },
+    "cladding-back-interior-l2": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/cladding-back-interior-l2.glb"
+    },
+    "cladding-right-interior-l2": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/cladding-right-interior-l2.glb"
+    },
+    "cladding-back-exterior": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/cladding-back-exterior.glb"
+    },
+    "cladding-right-exterior": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/cladding-right-exterior.glb"
+    },
+    "ceiling-ceiling-l1-west": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/ceiling-ceiling-l1-west.glb"
+    },
+    "ceiling-ceiling-l1-east": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/ceiling-ceiling-l1-east.glb"
+    },
+    "ceiling-ceiling-l1-back": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/ceiling-ceiling-l1-back.glb"
+    },
+    "ceiling-ceiling-l1-front": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/ceiling-ceiling-l1-front.glb"
+    },
+    "rooftopTelescope": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/rooftop-telescope.glb"
+    },
+    "observatory-lunar-albedo": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/materials/observatory-lunar-albedo.png"
+    },
+    "observatory-cloud-1": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/materials/observatory-cloud-1.png"
+    },
+    "observatory-cloud-2": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/materials/observatory-cloud-2.png"
+    },
+    "observatory-cloud-3": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/materials/observatory-cloud-3.png"
+    },
+    "observatory-sun-halo": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/materials/observatory-sun-halo.png"
+    },
+    "poseMonobloc": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/monobloc-chair.glb",
+      "scale": 1
+    },
+    "poseWoodenBench": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/wooden-bench.glb",
+      "scale": 0.005
+    },
+    "animeNatureTree01": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/realistic_tree_models_for_games.glb",
+      "scale": 0.3
+    },
+    "rooftopCoffeeTable": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/wooden-table-rooftop.glb",
+      "scale": 1
+    },
+    "rooftopCoffeeMachine": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/coffee-machine.glb",
+      "scale": 0.05
+    },
+    "realisticGrass": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/realistic_grass.glb"
+    },
+    "bonfire-flame-sprite": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/materials/bonfire-flame.png"
+    },
+    "bonfire-flame-tip-sprite": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/materials/bonfire-flame-tip.png"
+    },
+    "bonfire-ember-sprite": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/materials/bonfire-ember.png"
+    },
+    "bonfire-smoke-sprite": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/materials/bonfire-smoke.png"
+    },
+    "ringChairDarkBlue": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/ring-chair-dark-blue.glb"
+    },
+    "gardenLamp": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/garden-lamp.glb"
+    },
+    "rooftopStreetLight": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/stylized-street-light.glb",
+      "scale": 0.8
+    },
+    "divergenceMeterSteinsGate": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/divergence-meter-steinsgate.glb",
+      "scale": 1.0
+    },
+    "poseBedSagara": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/bed-sagara.glb",
+      "scale": 0.0009
+    },
+    "tensaZangetsu": {
+      "type": "model",
+      "format": "glb",
+      "src": "./assets/models/tensa-zangetsu.glb",
+      "scale": 0.005
+    },
+    "transmutation-circle": {
+      "type": "texture",
+      "format": "png",
+      "src": "./assets/images/transmutation-circle.png"
+    },
+    "tsukuyomi-albedo": {
+      "type": "texture",
+      "format": "webp",
+      "src": "./assets/materials/tsukuyomi-albedo.webp"
+    }
+  },
+  "materials": {
+    "star": {
+      "baseColor": "#d9deff",
+      "roughness": 0.6,
+      "metalness": 0,
+      "emissive": "#d9deff",
+      "emissiveIntensity": 1.2
+    },
+    "planet": {
+      "baseColor": "#000000",
+      "roughness": 1,
+      "metalness": 0,
+      "specularFactor": 0,
+      "emissive": "#000000",
+      "emissiveIntensity": 0,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    "ground": {
+      "baseColor": "#493321",
+      "roughness": 0.95,
+      "metalness": 0
+    },
+    "floor": {
+      "baseColor": "#484a4f",
+      "roughness": 0.78,
+      "metalness": 0
+    },
+    "wall": {
+      "baseColor": "#0f1217",
+      "roughness": 0.92,
+      "metalness": 0
+    },
+    "desk": {
+      "baseColor": "#ffffff",
+      "roughness": 0.62,
+      "metalness": 0,
+      "baseColorTexture": "desk-oak",
+      "textureWrap": "repeat",
+      "textureTransform": {
+        "scale": [
+          1,
+          1
+        ]
+      }
+    },
+    "legs": {
+      "baseColor": "#34363b",
+      "roughness": 0.58,
+      "metalness": 0.3
+    },
+    "case": {
+      "baseColor": "#35373e",
+      "roughness": 0.53,
+      "metalness": 0.28
+    },
+    "screen": {
+      "baseColor": "#151a25",
+      "roughness": 0.52,
+      "metalness": 0,
+      "emissive": "#26334b",
+      "emissiveIntensity": 0.2
+    },
+    "frame": {
+      "baseColor": "#5a5d66",
+      "roughness": 0.72,
+      "metalness": 0.1
+    },
+    "painting": {
+      "baseColor": "#ffffff",
+      "roughness": 0.85,
+      "metalness": 0,
+      "baseColorTexture": "einstein"
+    },
+    "glass": {
+      "baseColor": "#f7fbff0e",
+      "roughness": 0.055,
+      "metalness": 0,
+      "transmission": 0,
+      "ior": 1.47,
+      "transparent": true,
+      "alphaMode": "blend",
+      "alphaCutoff": 0,
+      "side": "front",
+      "castShadow": false,
+      "specularFactor": 1,
+      "clearcoat": 0.12,
+      "clearcoatRoughness": 0.06,
+      "alphaDither": false,
+      "opacity": 0.054901960784313725
+    },
+    "glass-trim": {
+      "baseColor": "#2a2d34",
+      "roughness": 0.42,
+      "metalness": 0.38
+    },
+    "formula-left": {
+      "baseColor": "#e5e9ef",
+      "roughness": 0.85,
+      "metalness": 0,
+      "baseColorTexture": "glass-formulas-left",
+      "transparent": true,
+      "alphaMode": "blend",
+      "alphaCutoff": 0,
+      "side": "double",
+      "castShadow": false,
+      "emissive": "#d9e5f2",
+      "emissiveIntensity": 0.12
+    },
+    "hardware-trim": {
+      "baseColor": "#53565e",
+      "roughness": 0.56,
+      "metalness": 0.32
+    },
+    "hardware-inset": {
+      "baseColor": "#1c2027",
+      "roughness": 0.67,
+      "metalness": 0.08
+    },
+    "keycap": {
+      "baseColor": "#282d36",
+      "roughness": 0.72,
+      "metalness": 0
+    },
+    "power-indicator": {
+      "baseColor": "#7796a4",
+      "roughness": 0.65,
+      "metalness": 0,
+      "emissive": "#7796a4",
+      "emissiveIntensity": 0.3
+    },
+    "upper-slab": {
+      "baseColor": "#c4c1ba",
+      "roughness": 0.85,
+      "metalness": 0
+    },
+    "stair-tread": {
+      "baseColor": "#b9b6af",
+      "roughness": 0.8,
+      "metalness": 0
+    },
+    "stair-rail": {
+      "baseColor": "#343942",
+      "roughness": 0.48,
+      "metalness": 0.35
+    },
+    "stair-guard-glass": {
+      "baseColor": "#e2edff24",
+      "roughness": 0.055,
+      "metalness": 0,
+      "transmission": 0,
+      "ior": 1.47,
+      "transparent": true,
+      "alphaMode": "blend",
+      "alphaCutoff": 0,
+      "side": "front",
+      "castShadow": false,
+      "specularFactor": 1,
+      "clearcoat": 0.12,
+      "clearcoatRoughness": 0.06,
+      "alphaDither": false,
+      "opacity": 0.1411764705882353
+    },
+    "observatory-moon": {
+      "baseColor": "#ffffff",
+      "emissive": "#000000",
+      "emissiveIntensity": 0,
+      "roughness": 1,
+      "metalness": 0,
+      "castShadow": false,
+      "receiveShadow": false,
+      "baseColorTexture": "observatory-lunar-albedo"
+    },
+    "observatory-pick-proxy": {
+      "baseColor": "#ffffff",
+      "alphaMode": "blend",
+      "opacity": 0,
+      "roughness": 1,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    "observatory-sun": {
+      "baseColor": "#2e1802",
+      "emissive": "#ffb900",
+      "emissiveIntensity": 0.95,
+      "roughness": 1,
+      "metalness": 0,
+      "castShadow": false,
+      "receiveShadow": false,
+      "specularFactor": 0
+    },
+    "observatory-cloud-1": {
+      "baseColor": "#ffffff",
+      "baseColorTexture": "observatory-cloud-1",
+      "roughness": 1,
+      "metalness": 0,
+      "transparent": true,
+      "alphaMode": "blend",
+      "side": "double",
+      "textureWrap": "clamp-to-edge",
+      "castShadow": false,
+      "receiveShadow": false,
+      "specularFactor": 0
+    },
+    "observatory-cloud-2": {
+      "baseColor": "#ffffff",
+      "baseColorTexture": "observatory-cloud-2",
+      "roughness": 1,
+      "metalness": 0,
+      "transparent": true,
+      "alphaMode": "blend",
+      "side": "double",
+      "textureWrap": "clamp-to-edge",
+      "castShadow": false,
+      "receiveShadow": false,
+      "specularFactor": 0
+    },
+    "observatory-cloud-3": {
+      "baseColor": "#ffffff",
+      "baseColorTexture": "observatory-cloud-3",
+      "roughness": 1,
+      "metalness": 0,
+      "transparent": true,
+      "alphaMode": "blend",
+      "side": "double",
+      "textureWrap": "clamp-to-edge",
+      "castShadow": false,
+      "receiveShadow": false,
+      "specularFactor": 0
+    },
+    "observatory-sun-halo": {
+      "baseColor": "#241300",
+      "baseColorTexture": "observatory-sun-halo",
+      "emissive": "#ffbe45",
+      "emissiveIntensity": 0.85,
+      "roughness": 1,
+      "metalness": 0,
+      "specularFactor": 0,
+      "transparent": true,
+      "alphaMode": "blend",
+      "side": "double",
+      "textureWrap": "clamp-to-edge",
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    "bonfire-log": {
+      "baseColor": "#6a4628",
+      "roughness": 0.95,
+      "metalness": 0
+    },
+    "bonfire-stone": {
+      "baseColor": "#4e4a46",
+      "roughness": 0.98,
+      "metalness": 0
+    },
+    "bonfire-vfx-flame": {
+      "baseColor": "#ffffff",
+      "baseColorTexture": "bonfire-flame-sprite",
+      "roughness": 1,
+      "metalness": 0,
+      "shadingModel": "pbr",
+      "transparent": true,
+      "alphaMode": "blend",
+      "side": "double",
+      "castShadow": false,
+      "alphaDither": false,
+      "emissive": "#ffffff",
+      "emissiveTexture": "bonfire-flame-sprite",
+      "emissiveIntensity": 0.85
+    },
+    "bonfire-vfx-flame-tip": {
+      "baseColor": "#ffffff",
+      "baseColorTexture": "bonfire-flame-tip-sprite",
+      "roughness": 1,
+      "metalness": 0,
+      "shadingModel": "pbr",
+      "transparent": true,
+      "alphaMode": "blend",
+      "side": "double",
+      "castShadow": false,
+      "alphaDither": false,
+      "emissive": "#ffffff",
+      "emissiveTexture": "bonfire-flame-tip-sprite",
+      "emissiveIntensity": 0.85
+    },
+    "bonfire-vfx-ember": {
+      "baseColor": "#ffffff",
+      "baseColorTexture": "bonfire-ember-sprite",
+      "roughness": 1,
+      "metalness": 0,
+      "shadingModel": "pbr",
+      "transparent": true,
+      "alphaMode": "blend",
+      "side": "double",
+      "castShadow": false,
+      "alphaDither": false,
+      "emissive": "#ffffff",
+      "emissiveTexture": "bonfire-ember-sprite",
+      "emissiveIntensity": 1.3
+    },
+    "bonfire-vfx-smoke": {
+      "baseColor": "#ffffff",
+      "baseColorTexture": "bonfire-smoke-sprite",
+      "roughness": 1,
+      "metalness": 0,
+      "shadingModel": "pbr",
+      "transparent": true,
+      "alphaMode": "blend",
+      "side": "double",
+      "castShadow": false,
+      "alphaDither": false
+    },
+    "planet-ring-core": {
+      "baseColor": "#fff2d8",
+      "roughness": 1,
+      "metalness": 0,
+      "specularFactor": 0,
+      "emissive": "#fff2d8",
+      "emissiveIntensity": 1.15,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    "planet-ring-inner": {
+      "baseColor": "#ffc078",
+      "roughness": 1,
+      "metalness": 0,
+      "specularFactor": 0,
+      "emissive": "#ffc078",
+      "emissiveIntensity": 0.95,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    "planet-ring-outer": {
+      "baseColor": "#ff862f",
+      "roughness": 1,
+      "metalness": 0,
+      "specularFactor": 0,
+      "emissive": "#ff862f",
+      "emissiveIntensity": 0.85,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    "transmutation-circle": {
+      "baseColor": "#ffffff",
+      "baseColorTexture": "transmutation-circle",
+      "opacity": 0.9,
+      "roughness": 1,
+      "metalness": 0,
+      "specularFactor": 0,
+      "transparent": true,
+      "alphaMode": "blend",
+      "side": "double",
+      "textureWrap": "clamp-to-edge",
+      "castShadow": false,
+      "receiveShadow": false,
+      "emissive": "#ffffff",
+      "emissiveIntensity": 0.24
+    },
+    "tsukuyomi-planet": {
+      "baseColor": "#ffffff",
+      "baseColorTexture": "tsukuyomi-albedo",
+      "emissive": "#ffffff",
+      "emissiveTexture": "tsukuyomi-albedo",
+      "emissiveIntensity": 0.65,
+      "roughness": 1,
+      "metalness": 0,
+      "specularFactor": 0,
+      "castShadow": false,
+      "receiveShadow": false
+    }
+  },
+  "geometries": {
+    "star-point": {
+      "kind": "sphere",
+      "radius": 0.07,
+      "segments": 8,
+      "rings": 4
+    },
+    "distant-planet": {
+      "kind": "sphere",
+      "radius": 8,
+      "segments": 48,
+      "rings": 24
+    },
+    "planet-ring": {
+      "kind": "sweep",
+      "profile": "planet-ring-section",
+      "path": "planet-ring",
+      "cap": true
+    },
+    "workspace-floor-rounded": {
+      "kind": "roundedBox",
+      "size": [
+        24,
+        0.16,
+        18
+      ],
+      "radius": 0.035,
+      "segments": 4,
+      "uv": {
+        "mode": "planar",
+        "axis": "xz"
+      }
+    },
+    "craft-wall-rounded": {
+      "kind": "roundedBox",
+      "size": [
+        16,
+        8,
+        0.3
+      ],
+      "radius": 0.105,
+      "segments": 8,
+      "uv": {
+        "mode": "planar",
+        "axis": "xy"
+      }
+    },
+    "einstein-wall-rounded": {
+      "kind": "roundedBox",
+      "size": [
+        0.3,
+        8,
+        12.899999999999999
+      ],
+      "radius": 0.105,
+      "segments": 8,
+      "uv": {
+        "mode": "planar",
+        "axis": "yz"
+      }
+    },
+    "glass-left-wall-rounded": {
+      "kind": "roundedBox",
+      "size": [
+        0.12,
+        8,
+        12.899999999999999
+      ],
+      "radius": 0.028,
+      "segments": 4,
+      "uv": {
+        "mode": "planar",
+        "axis": "yz"
+      }
+    },
+    "glass-front-left-rounded": {
+      "kind": "roundedBox",
+      "size": [
+        1.4799999999999995,
+        2.7,
+        0.12
+      ],
+      "radius": 0.026,
+      "segments": 4,
+      "uv": {
+        "mode": "planar",
+        "axis": "xy"
+      }
+    },
+    "glass-front-right-rounded": {
+      "kind": "roundedBox",
+      "size": [
+        5,
+        2.7,
+        0.12
+      ],
+      "radius": 0.026,
+      "segments": 4,
+      "uv": {
+        "mode": "planar",
+        "axis": "xy"
+      }
+    },
+    "glass-front-garage-east-rounded": {
+      "kind": "roundedBox",
+      "size": [
+        3.7000000000000006,
+        2.7,
+        0.12
+      ],
+      "radius": 0.026,
+      "segments": 4,
+      "uv": {
+        "mode": "planar",
+        "axis": "xy"
+      }
+    },
+    "glass-front-top-rounded": {
+      "kind": "roundedBox",
+      "size": [
+        15.58,
+        5.3,
+        0.12
+      ],
+      "radius": 0.026,
+      "segments": 4,
+      "uv": {
+        "mode": "planar",
+        "axis": "xy"
+      }
+    },
+    "formula-left-plane": {
+      "kind": "plane",
+      "size": [
+        2.4,
+        2.4
+      ]
+    },
+    "pc-tower-rounded": {
+      "kind": "roundedBox",
+      "size": [
+        0.23,
+        0.47,
+        0.42
+      ],
+      "radius": 0.022,
+      "segments": 4
+    },
+    "pc-monitor-rounded": {
+      "kind": "roundedBox",
+      "size": [
+        0.66,
+        0.39,
+        0.04
+      ],
+      "radius": 0.009,
+      "segments": 4
+    },
+    "desk-sculpted": {
+      "kind": "transform",
+      "rotation": [
+        -1.5707963267948966,
+        0,
+        0
+      ],
+      "source": {
+        "kind": "extrude",
+        "profile": "desk-outline",
+        "depth": 0.08,
+        "bevel": {
+          "size": 0.015,
+          "segments": 3
+        }
+      },
+      "uv": {
+        "mode": "planar",
+        "axis": "xz"
+      }
+    },
+    "desk-leg-shared": {
+      "kind": "roundedBox",
+      "size": [
+        0.075,
+        0.73,
+        0.075
+      ],
+      "radius": 0.009,
+      "segments": 3
+    },
+    "monitor-foot-beveled": {
+      "kind": "transform",
+      "rotation": [
+        -1.5707963267948966,
+        0,
+        0
+      ],
+      "source": {
+        "kind": "extrude",
+        "profile": "monitor-foot-outline",
+        "depth": 0.025,
+        "bevel": {
+          "size": 0.005,
+          "segments": 2
+        }
+      }
+    },
+    "monitor-neck-sweep": {
+      "kind": "sweep",
+      "profile": "monitor-neck-section",
+      "path": "monitor-neck-path",
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "cap": true
+    },
+    "monitor-glass": {
+      "kind": "roundedBox",
+      "size": [
+        0.636,
+        0.366,
+        0.006
+      ],
+      "radius": 0.002,
+      "segments": 3
+    },
+    "tower-fascia-extrude": {
+      "kind": "extrude",
+      "profile": "tower-fascia-outline",
+      "depth": 0.007
+    },
+    "tower-recess": {
+      "kind": "roundedBox",
+      "size": [
+        0.19,
+        0.38,
+        0.003
+      ],
+      "radius": 0.001,
+      "segments": 2
+    },
+    "tower-power-light": {
+      "kind": "roundedBox",
+      "size": [
+        0.024,
+        0.005,
+        0.003
+      ],
+      "radius": 0.001,
+      "segments": 2
+    },
+    "keyboard-chassis": {
+      "kind": "roundedBox",
+      "size": [
+        0.4,
+        0.025,
+        0.15
+      ],
+      "radius": 0.006,
+      "segments": 3
+    },
+    "pc-keycap-shared": {
+      "kind": "roundedBox",
+      "size": [
+        0.025,
+        0.005,
+        0.019
+      ],
+      "radius": 0.001,
+      "segments": 1
+    },
+    "pc-spacebar": {
+      "kind": "roundedBox",
+      "size": [
+        0.151,
+        0.005,
+        0.019
+      ],
+      "radius": 0.001,
+      "segments": 1
+    },
+    "observatory-cloud-card-1-1": {
+      "kind": "mesh",
+      "positions": [
+        -10.94731,
+        -4.41686,
+        1.729787,
+        11.039856,
+        -4.41686,
+        0.97843,
+        10.94731,
+        4.41686,
+        -1.729787,
+        -11.039856,
+        4.41686,
+        -0.97843
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-1-2": {
+      "kind": "mesh",
+      "positions": [
+        -7.080251,
+        -4.41686,
+        6.41852,
+        8.597229,
+        -4.41686,
+        -4.173129,
+        7.080251,
+        4.41686,
+        -6.41852,
+        -8.597229,
+        4.41686,
+        4.173129
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-2-1": {
+      "kind": "mesh",
+      "positions": [
+        -7.493854,
+        -5.123493,
+        10.789048,
+        10.252309,
+        -5.123493,
+        -8.212891,
+        7.493854,
+        5.123493,
+        -10.789048,
+        -10.252309,
+        5.123493,
+        8.212891
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-2-2": {
+      "kind": "mesh",
+      "positions": [
+        -0.272275,
+        -5.123493,
+        11.334888,
+        3.977809,
+        -5.123493,
+        -10.617478,
+        0.272275,
+        5.123493,
+        -11.334888,
+        -3.977809,
+        5.123493,
+        10.617478
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-3-1": {
+      "kind": "mesh",
+      "positions": [
+        1.875546,
+        -4.075452,
+        9.874868,
+        0.147321,
+        -4.075452,
+        -10.050323,
+        -1.875546,
+        4.075452,
+        -9.874868,
+        -0.147321,
+        4.075452,
+        10.050323
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-3-2": {
+      "kind": "mesh",
+      "positions": [
+        5.991083,
+        -4.075452,
+        6.252809,
+        -4.370398,
+        -4.075452,
+        -7.475983,
+        -5.991083,
+        4.075452,
+        -6.252809,
+        4.370398,
+        4.075452,
+        7.475983
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-4-1": {
+      "kind": "mesh",
+      "positions": [
+        11.804214,
+        -5.269109,
+        6.877203,
+        -9.166023,
+        -5.269109,
+        -10.130124,
+        -11.804214,
+        5.269109,
+        -6.877203,
+        9.166023,
+        5.269109,
+        10.130124
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-4-2": {
+      "kind": "mesh",
+      "positions": [
+        11.778172,
+        -5.269109,
+        -0.672421,
+        -11.270858,
+        -5.269109,
+        -3.485003,
+        -11.778172,
+        5.269109,
+        0.672421,
+        11.270858,
+        5.269109,
+        3.485003
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-5-1": {
+      "kind": "mesh",
+      "positions": [
+        11.234609,
+        -4.743045,
+        -4.548481,
+        -12.056821,
+        -4.743045,
+        1.24024,
+        -11.234609,
+        4.743045,
+        4.548481,
+        12.056821,
+        4.743045,
+        -1.24024
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-5-2": {
+      "kind": "mesh",
+      "positions": [
+        5.936367,
+        -4.743045,
+        -8.612031,
+        -8.390282,
+        -4.743045,
+        6.245854,
+        -5.936367,
+        4.743045,
+        8.612031,
+        8.390282,
+        4.743045,
+        -6.245854
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-6-1": {
+      "kind": "mesh",
+      "positions": [
+        4.310145,
+        -4.467272,
+        -10.188745,
+        -6.370043,
+        -4.467272,
+        9.044912,
+        -4.310145,
+        4.467272,
+        10.188745,
+        6.370043,
+        4.467272,
+        -9.044912
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-6-2": {
+      "kind": "mesh",
+      "positions": [
+        -1.678582,
+        -4.467272,
+        -9.384127,
+        -0.674266,
+        -4.467272,
+        9.509198,
+        1.678582,
+        4.467272,
+        9.384127,
+        0.674266,
+        4.467272,
+        -9.509198
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-7-1": {
+      "kind": "mesh",
+      "positions": [
+        -6.582497,
+        -4.911821,
+        -10.786902,
+        3.168581,
+        -4.911821,
+        12.233013,
+        6.582497,
+        4.911821,
+        10.786902,
+        -3.168581,
+        4.911821,
+        -12.233013
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-7-2": {
+      "kind": "mesh",
+      "positions": [
+        -9.872642,
+        -4.911821,
+        -4.640039,
+        7.748338,
+        -4.911821,
+        7.678689,
+        9.872642,
+        4.911821,
+        4.640039,
+        -7.748338,
+        4.911821,
+        -7.678689
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-8-1": {
+      "kind": "mesh",
+      "positions": [
+        -8.244174,
+        -3.669954,
+        -3.72202,
+        7.337553,
+        -3.669954,
+        5.289627,
+        8.244174,
+        3.669954,
+        3.72202,
+        -7.337553,
+        3.669954,
+        -5.289627
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-cloud-card-8-2": {
+      "kind": "mesh",
+      "positions": [
+        -7.702805,
+        -3.669954,
+        1.180777,
+        7.767357,
+        -3.669954,
+        0.628972,
+        7.702805,
+        3.669954,
+        -1.180777,
+        -7.767357,
+        3.669954,
+        -0.628972
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-sun-halo-1": {
+      "kind": "mesh",
+      "positions": [
+        -3.85,
+        -3.85,
+        0,
+        3.85,
+        -3.85,
+        0,
+        3.85,
+        3.85,
+        0,
+        -3.85,
+        3.85,
+        0
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-sun-halo-2": {
+      "kind": "mesh",
+      "positions": [
+        0,
+        -3.85,
+        -3.85,
+        0,
+        -3.85,
+        3.85,
+        0,
+        3.85,
+        3.85,
+        0,
+        3.85,
+        -3.85
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "observatory-sun-halo-3": {
+      "kind": "mesh",
+      "positions": [
+        -3.85,
+        0,
+        -3.85,
+        3.85,
+        0,
+        -3.85,
+        3.85,
+        0,
+        3.85,
+        -3.85,
+        0,
+        3.85
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "attributes": {
+        "uvs": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "planet-ring-inner": {
+      "kind": "sweep",
+      "profile": "planet-ring-inner-section",
+      "path": "planet-ring-inner",
+      "cap": true
+    },
+    "planet-ring-outer": {
+      "kind": "sweep",
+      "profile": "planet-ring-outer-section",
+      "path": "planet-ring-outer",
+      "cap": true
+    },
+    "transmutation-circle": {
+      "kind": "plane",
+      "size": [
+        8,
+        8
+      ]
+    },
+    "tsukuyomi-sphere": {
+      "kind": "sphere",
+      "radius": 6.5,
+      "segments": 96,
+      "rings": 48
+    }
+  },
+  "curves": {
+    "planet-ring": {
+      "kind": "arc",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "radial": [
+        1,
+        0,
+        0
+      ],
+      "radius": 12,
+      "startAngle": 0,
+      "endAngle": 6.2681853071795866,
+      "segments": 96
+    },
+    "monitor-neck-path": {
+      "kind": "cubicBezier",
+      "points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.052,
+          -0.035
+        ],
+        [
+          0,
+          0.165,
+          -0.036
+        ],
+        [
+          0,
+          0.226,
+          -0.015
+        ]
+      ],
+      "segments": 16
+    },
+    "planet-ring-inner": {
+      "kind": "arc",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "radial": [
+        1,
+        0,
+        0
+      ],
+      "radius": 11.77,
+      "startAngle": 0,
+      "endAngle": 6.2681853071795866,
+      "segments": 96
+    },
+    "planet-ring-outer": {
+      "kind": "arc",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "radial": [
+        1,
+        0,
+        0
+      ],
+      "radius": 12.23,
+      "startAngle": 0,
+      "endAngle": 6.2681853071795866,
+      "segments": 96
+    }
+  },
+  "profiles": {
+    "planet-ring-section": {
+      "points": [
+        [
+          -0.14,
+          -0.05
+        ],
+        [
+          0.14,
+          -0.05
+        ],
+        [
+          0.14,
+          0.05
+        ],
+        [
+          -0.14,
+          0.05
+        ]
+      ]
+    },
+    "desk-outline": {
+      "points": [
+        [
+          1.225,
+          0.375
+        ],
+        [
+          1.2192909649383465,
+          0.4037012574273817
+        ],
+        [
+          1.203033008588991,
+          0.42803300858899107
+        ],
+        [
+          1.1787012574273819,
+          0.4442909649383465
+        ],
+        [
+          1.1500000000000001,
+          0.45
+        ],
+        [
+          -1.1500000000000001,
+          0.45
+        ],
+        [
+          -1.1787012574273819,
+          0.4442909649383465
+        ],
+        [
+          -1.203033008588991,
+          0.42803300858899107
+        ],
+        [
+          -1.2192909649383465,
+          0.4037012574273817
+        ],
+        [
+          -1.225,
+          0.375
+        ],
+        [
+          -1.225,
+          -0.375
+        ],
+        [
+          -1.2192909649383465,
+          -0.4037012574273817
+        ],
+        [
+          -1.2030330085889913,
+          -0.42803300858899107
+        ],
+        [
+          -1.1787012574273819,
+          -0.44429096493834647
+        ],
+        [
+          -1.1500000000000001,
+          -0.45
+        ],
+        [
+          1.1500000000000001,
+          -0.45
+        ],
+        [
+          1.1787012574273819,
+          -0.4442909649383465
+        ],
+        [
+          1.203033008588991,
+          -0.42803300858899107
+        ],
+        [
+          1.2192909649383465,
+          -0.4037012574273818
+        ],
+        [
+          1.225,
+          -0.375
+        ]
+      ]
+    },
+    "monitor-foot-outline": {
+      "points": [
+        [
+          0.125,
+          0.064
+        ],
+        [
+          0.12302086784529345,
+          0.07394976924149234
+        ],
+        [
+          0.11738477631085024,
+          0.08238477631085023
+        ],
+        [
+          0.10894976924149234,
+          0.08802086784529345
+        ],
+        [
+          0.099,
+          0.09
+        ],
+        [
+          -0.099,
+          0.09
+        ],
+        [
+          -0.10894976924149234,
+          0.08802086784529345
+        ],
+        [
+          -0.11738477631085023,
+          0.08238477631085024
+        ],
+        [
+          -0.12302086784529345,
+          0.07394976924149234
+        ],
+        [
+          -0.125,
+          0.064
+        ],
+        [
+          -0.125,
+          -0.064
+        ],
+        [
+          -0.12302086784529347,
+          -0.07394976924149232
+        ],
+        [
+          -0.11738477631085024,
+          -0.08238477631085023
+        ],
+        [
+          -0.10894976924149236,
+          -0.08802086784529345
+        ],
+        [
+          -0.099,
+          -0.09
+        ],
+        [
+          0.099,
+          -0.09
+        ],
+        [
+          0.10894976924149234,
+          -0.08802086784529345
+        ],
+        [
+          0.11738477631085023,
+          -0.08238477631085024
+        ],
+        [
+          0.12302086784529345,
+          -0.07394976924149235
+        ],
+        [
+          0.125,
+          -0.064
+        ]
+      ]
+    },
+    "monitor-neck-section": {
+      "points": [
+        [
+          0.0235,
+          0.0065
+        ],
+        [
+          0.022830127018922192,
+          0.009
+        ],
+        [
+          0.020999999999999998,
+          0.010830127018922192
+        ],
+        [
+          0.0185,
+          0.0115
+        ],
+        [
+          -0.0185,
+          0.0115
+        ],
+        [
+          -0.020999999999999998,
+          0.010830127018922192
+        ],
+        [
+          -0.022830127018922192,
+          0.009000000000000001
+        ],
+        [
+          -0.0235,
+          0.006500000000000001
+        ],
+        [
+          -0.0235,
+          -0.006499999999999999
+        ],
+        [
+          -0.022830127018922192,
+          -0.008999999999999998
+        ],
+        [
+          -0.021,
+          -0.010830127018922192
+        ],
+        [
+          -0.0185,
+          -0.0115
+        ],
+        [
+          0.0185,
+          -0.0115
+        ],
+        [
+          0.020999999999999998,
+          -0.010830127018922192
+        ],
+        [
+          0.022830127018922192,
+          -0.009000000000000001
+        ],
+        [
+          0.0235,
+          -0.006500000000000001
+        ]
+      ]
+    },
+    "tower-fascia-outline": {
+      "points": [
+        [
+          0.102,
+          0.198
+        ],
+        [
+          0.10085819298766929,
+          0.20374025148547636
+        ],
+        [
+          0.09760660171779821,
+          0.2086066017177982
+        ],
+        [
+          0.09274025148547634,
+          0.2118581929876693
+        ],
+        [
+          0.087,
+          0.21300000000000002
+        ],
+        [
+          -0.087,
+          0.21300000000000002
+        ],
+        [
+          -0.09274025148547634,
+          0.2118581929876693
+        ],
+        [
+          -0.09760660171779821,
+          0.2086066017177982
+        ],
+        [
+          -0.10085819298766929,
+          0.20374025148547636
+        ],
+        [
+          -0.102,
+          0.198
+        ],
+        [
+          -0.102,
+          -0.198
+        ],
+        [
+          -0.10085819298766929,
+          -0.20374025148547636
+        ],
+        [
+          -0.09760660171779821,
+          -0.2086066017177982
+        ],
+        [
+          -0.09274025148547635,
+          -0.2118581929876693
+        ],
+        [
+          -0.087,
+          -0.21300000000000002
+        ],
+        [
+          0.087,
+          -0.21300000000000002
+        ],
+        [
+          0.09274025148547635,
+          -0.2118581929876693
+        ],
+        [
+          0.0976066017177982,
+          -0.2086066017177982
+        ],
+        [
+          0.10085819298766929,
+          -0.20374025148547636
+        ],
+        [
+          0.102,
+          -0.198
+        ]
+      ],
+      "holes": [
+        [
+          [
+            0.0725,
+            -0.122
+          ],
+          [
+            0.07162132034355964,
+            -0.11987867965644036
+          ],
+          [
+            0.06949999999999999,
+            -0.119
+          ],
+          [
+            -0.06949999999999999,
+            -0.119
+          ],
+          [
+            -0.07162132034355964,
+            -0.11987867965644036
+          ],
+          [
+            -0.0725,
+            -0.122
+          ],
+          [
+            -0.0725,
+            -0.128
+          ],
+          [
+            -0.07162132034355964,
+            -0.13012132034355964
+          ],
+          [
+            -0.06949999999999999,
+            -0.131
+          ],
+          [
+            0.06949999999999999,
+            -0.131
+          ],
+          [
+            0.07162132034355964,
+            -0.13012132034355964
+          ],
+          [
+            0.0725,
+            -0.128
+          ]
+        ],
+        [
+          [
+            0.0725,
+            -0.097
+          ],
+          [
+            0.07162132034355964,
+            -0.09487867965644037
+          ],
+          [
+            0.06949999999999999,
+            -0.094
+          ],
+          [
+            -0.06949999999999999,
+            -0.094
+          ],
+          [
+            -0.07162132034355964,
+            -0.09487867965644037
+          ],
+          [
+            -0.0725,
+            -0.097
+          ],
+          [
+            -0.0725,
+            -0.10300000000000001
+          ],
+          [
+            -0.07162132034355964,
+            -0.10512132034355964
+          ],
+          [
+            -0.06949999999999999,
+            -0.10600000000000001
+          ],
+          [
+            0.06949999999999999,
+            -0.10600000000000001
+          ],
+          [
+            0.07162132034355964,
+            -0.10512132034355964
+          ],
+          [
+            0.0725,
+            -0.10300000000000001
+          ]
+        ],
+        [
+          [
+            0.0725,
+            -0.072
+          ],
+          [
+            0.07162132034355964,
+            -0.06987867965644036
+          ],
+          [
+            0.06949999999999999,
+            -0.06899999999999999
+          ],
+          [
+            -0.06949999999999999,
+            -0.06899999999999999
+          ],
+          [
+            -0.07162132034355964,
+            -0.06987867965644036
+          ],
+          [
+            -0.0725,
+            -0.072
+          ],
+          [
+            -0.0725,
+            -0.078
+          ],
+          [
+            -0.07162132034355964,
+            -0.08012132034355963
+          ],
+          [
+            -0.06949999999999999,
+            -0.081
+          ],
+          [
+            0.06949999999999999,
+            -0.081
+          ],
+          [
+            0.07162132034355964,
+            -0.08012132034355963
+          ],
+          [
+            0.0725,
+            -0.078
+          ]
+        ],
+        [
+          [
+            0.0725,
+            -0.046999999999999986
+          ],
+          [
+            0.07162132034355964,
+            -0.04487867965644035
+          ],
+          [
+            0.06949999999999999,
+            -0.043999999999999984
+          ],
+          [
+            -0.06949999999999999,
+            -0.043999999999999984
+          ],
+          [
+            -0.07162132034355964,
+            -0.04487867965644035
+          ],
+          [
+            -0.0725,
+            -0.046999999999999986
+          ],
+          [
+            -0.0725,
+            -0.05299999999999999
+          ],
+          [
+            -0.07162132034355964,
+            -0.05512132034355963
+          ],
+          [
+            -0.06949999999999999,
+            -0.055999999999999994
+          ],
+          [
+            0.06949999999999999,
+            -0.055999999999999994
+          ],
+          [
+            0.07162132034355964,
+            -0.05512132034355963
+          ],
+          [
+            0.0725,
+            -0.05299999999999999
+          ]
+        ],
+        [
+          [
+            0.0725,
+            -0.021999999999999992
+          ],
+          [
+            0.07162132034355964,
+            -0.019878679656440357
+          ],
+          [
+            0.06949999999999999,
+            -0.01899999999999999
+          ],
+          [
+            -0.06949999999999999,
+            -0.01899999999999999
+          ],
+          [
+            -0.07162132034355964,
+            -0.019878679656440357
+          ],
+          [
+            -0.0725,
+            -0.021999999999999992
+          ],
+          [
+            -0.0725,
+            -0.027999999999999997
+          ],
+          [
+            -0.07162132034355964,
+            -0.030121320343559632
+          ],
+          [
+            -0.06949999999999999,
+            -0.031
+          ],
+          [
+            0.06949999999999999,
+            -0.031
+          ],
+          [
+            0.07162132034355964,
+            -0.030121320343559632
+          ],
+          [
+            0.0725,
+            -0.027999999999999997
+          ]
+        ],
+        [
+          [
+            0.0725,
+            0.0030000000000000027
+          ],
+          [
+            0.07162132034355964,
+            0.005121320343559638
+          ],
+          [
+            0.06949999999999999,
+            0.006000000000000005
+          ],
+          [
+            -0.06949999999999999,
+            0.006000000000000005
+          ],
+          [
+            -0.07162132034355964,
+            0.005121320343559638
+          ],
+          [
+            -0.0725,
+            0.0030000000000000027
+          ],
+          [
+            -0.0725,
+            -0.0030000000000000027
+          ],
+          [
+            -0.07162132034355964,
+            -0.005121320343559638
+          ],
+          [
+            -0.06949999999999999,
+            -0.006000000000000005
+          ],
+          [
+            0.06949999999999999,
+            -0.006000000000000005
+          ],
+          [
+            0.07162132034355964,
+            -0.005121320343559638
+          ],
+          [
+            0.0725,
+            -0.0030000000000000027
+          ]
+        ]
+      ]
+    },
+    "planet-ring-inner-section": {
+      "points": [
+        [
+          -0.09,
+          -0.05
+        ],
+        [
+          0.09,
+          -0.05
+        ],
+        [
+          0.09,
+          0.05
+        ],
+        [
+          -0.09,
+          0.05
+        ]
+      ]
+    },
+    "planet-ring-outer-section": {
+      "points": [
+        [
+          -0.09,
+          -0.05
+        ],
+        [
+          0.09,
+          -0.05
+        ],
+        [
+          0.09,
+          0.05
+        ],
+        [
+          -0.09,
+          0.05
+        ]
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "sky-star-0",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        54.085429,
+        11.061694,
+        -34.31334
+      ]
+    },
+    {
+      "id": "sky-star-1",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -62.856912,
+        12.496141,
+        -10.856109
+      ]
+    },
+    {
+      "id": "sky-star-2",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -20.084445,
+        57.890585,
+        21.686291
+      ]
+    },
+    {
+      "id": "sky-star-3",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        30.538714,
+        54.640927,
+        -17.514453
+      ]
+    },
+    {
+      "id": "sky-star-4",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        27.93612,
+        36.235993,
+        46.168452
+      ]
+    },
+    {
+      "id": "sky-star-5",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        21.988159,
+        43.762005,
+        -42.736492
+      ]
+    },
+    {
+      "id": "sky-star-6",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -44.779462,
+        15.514764,
+        44.486985
+      ]
+    },
+    {
+      "id": "sky-star-7",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        58.095755,
+        13.296627,
+        25.943842
+      ]
+    },
+    {
+      "id": "sky-star-8",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        39.905557,
+        50.109405,
+        11.026969
+      ]
+    },
+    {
+      "id": "sky-star-9",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -29.292571,
+        50.714211,
+        -28.195994
+      ]
+    },
+    {
+      "id": "sky-star-10",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -26.996714,
+        26.446139,
+        52.884583
+      ]
+    },
+    {
+      "id": "sky-star-11",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        20.534386,
+        61.026872,
+        -8.891559
+      ]
+    },
+    {
+      "id": "sky-star-12",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        25.095119,
+        41.042988,
+        43.711648
+      ]
+    },
+    {
+      "id": "sky-star-13",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        11.733715,
+        40.033252,
+        49.846351
+      ]
+    },
+    {
+      "id": "sky-star-14",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        11.068364,
+        44.485677,
+        -46.081622
+      ]
+    },
+    {
+      "id": "sky-star-15",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        15.271705,
+        51.965957,
+        35.934862
+      ]
+    },
+    {
+      "id": "sky-star-16",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -26.434881,
+        58.01419,
+        -12.670864
+      ]
+    },
+    {
+      "id": "sky-star-17",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        59.020379,
+        25.637934,
+        9.181022
+      ]
+    },
+    {
+      "id": "sky-star-18",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        17.088641,
+        44.127783,
+        44.561386
+      ]
+    },
+    {
+      "id": "sky-star-19",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -41.099649,
+        29.508069,
+        40.805548
+      ]
+    },
+    {
+      "id": "sky-star-20",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        59.865077,
+        18.34126,
+        17.457686
+      ]
+    },
+    {
+      "id": "sky-star-21",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -10.319492,
+        47.111351,
+        -43.577846
+      ]
+    },
+    {
+      "id": "sky-star-22",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -20.717292,
+        43.15034,
+        43.97547
+      ]
+    },
+    {
+      "id": "sky-star-23",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -43.948203,
+        46.52389,
+        11.361476
+      ]
+    },
+    {
+      "id": "sky-star-24",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -12.791721,
+        25.088912,
+        58.582577
+      ]
+    },
+    {
+      "id": "sky-star-25",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -49.230555,
+        31.558113,
+        -28.380238
+      ]
+    },
+    {
+      "id": "sky-star-26",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -32.408801,
+        48.585999,
+        -28.531918
+      ]
+    },
+    {
+      "id": "sky-star-27",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -36.5219,
+        42.20845,
+        -33.310622
+      ]
+    },
+    {
+      "id": "sky-star-28",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        36.471901,
+        21.555242,
+        -49.296774
+      ]
+    },
+    {
+      "id": "sky-star-29",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -22.910375,
+        31.89282,
+        51.797324
+      ]
+    },
+    {
+      "id": "sky-star-30",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -16.556505,
+        32.674715,
+        53.695858
+      ]
+    },
+    {
+      "id": "sky-star-31",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -37.438955,
+        42.060228,
+        32.469399
+      ]
+    },
+    {
+      "id": "sky-star-32",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        18.555846,
+        62.039888,
+        -5.633188
+      ]
+    },
+    {
+      "id": "sky-star-33",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        49.451046,
+        42.059791,
+        3.250858
+      ]
+    },
+    {
+      "id": "sky-star-34",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -14.484812,
+        45.397541,
+        44.20694
+      ]
+    },
+    {
+      "id": "sky-star-35",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        39.126911,
+        41.3915,
+        31.318182
+      ]
+    },
+    {
+      "id": "sky-star-36",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        58.587069,
+        26.29345,
+        10.06031
+      ]
+    },
+    {
+      "id": "sky-star-37",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -56.887201,
+        28.784038,
+        -12.661973
+      ]
+    },
+    {
+      "id": "sky-star-38",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        53.19577,
+        37.19166,
+        3.462731
+      ]
+    },
+    {
+      "id": "sky-star-39",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -14.839954,
+        52.069948,
+        -35.965209
+      ]
+    },
+    {
+      "id": "sky-star-40",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        19.68057,
+        56.848146,
+        24.616326
+      ]
+    },
+    {
+      "id": "sky-star-41",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        20.789002,
+        19.953496,
+        58.263843
+      ]
+    },
+    {
+      "id": "sky-star-42",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        26.166428,
+        31.446681,
+        -50.511625
+      ]
+    },
+    {
+      "id": "sky-star-43",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -21.9241,
+        45.991504,
+        -40.362301
+      ]
+    },
+    {
+      "id": "sky-star-44",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        14.338491,
+        13.629732,
+        61.91638
+      ]
+    },
+    {
+      "id": "sky-star-45",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -12.227223,
+        36.432497,
+        -52.422974
+      ]
+    },
+    {
+      "id": "sky-star-46",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -23.47151,
+        60.482175,
+        -3.999339
+      ]
+    },
+    {
+      "id": "sky-star-47",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -14.53193,
+        61.784456,
+        -14.017988
+      ]
+    },
+    {
+      "id": "sky-star-48",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        59.487074,
+        24.550666,
+        9.140725
+      ]
+    },
+    {
+      "id": "sky-star-49",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -58.706005,
+        27.206498,
+        -6.197696
+      ]
+    },
+    {
+      "id": "sky-star-50",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -57.58326,
+        24.906463,
+        16.995184
+      ]
+    },
+    {
+      "id": "sky-star-51",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        20.01671,
+        48.344798,
+        -38.563089
+      ]
+    },
+    {
+      "id": "sky-star-52",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        33.960151,
+        53.384519,
+        14.892994
+      ]
+    },
+    {
+      "id": "sky-star-53",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -33.797535,
+        21.058055,
+        51.373971
+      ]
+    },
+    {
+      "id": "sky-star-54",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -17.281227,
+        62.656657,
+        -0.708904
+      ]
+    },
+    {
+      "id": "sky-star-55",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -16.313302,
+        31.502831,
+        54.465106
+      ]
+    },
+    {
+      "id": "sky-star-56",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        21.710705,
+        30.62164,
+        53.065624
+      ]
+    },
+    {
+      "id": "sky-star-57",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        35.683643,
+        15.074053,
+        52.196269
+      ]
+    },
+    {
+      "id": "sky-star-58",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        46.699949,
+        41.919948,
+        -16.936136
+      ]
+    },
+    {
+      "id": "sky-star-59",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        51.350075,
+        17.521017,
+        35.793628
+      ]
+    },
+    {
+      "id": "sky-star-60",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        58.580166,
+        14.306072,
+        24.263151
+      ]
+    },
+    {
+      "id": "sky-star-61",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -40.778012,
+        26.384181,
+        43.197555
+      ]
+    },
+    {
+      "id": "sky-star-62",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        48.217746,
+        43.436145,
+        3.653802
+      ]
+    },
+    {
+      "id": "sky-star-63",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        25.181456,
+        59.823079,
+        -3.477576
+      ]
+    },
+    {
+      "id": "sky-star-64",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -21.463061,
+        61.053714,
+        6.06474
+      ]
+    },
+    {
+      "id": "sky-star-65",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -41.67838,
+        40.630657,
+        28.932031
+      ]
+    },
+    {
+      "id": "sky-star-66",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -41.203917,
+        19.981467,
+        46.130015
+      ]
+    },
+    {
+      "id": "sky-star-67",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -7.870807,
+        62.55435,
+        15.811505
+      ]
+    },
+    {
+      "id": "sky-star-68",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -26.649347,
+        20.451735,
+        55.646553
+      ]
+    },
+    {
+      "id": "sky-star-69",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -62.411054,
+        17.069207,
+        -6.205043
+      ]
+    },
+    {
+      "id": "sky-star-70",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -27.164117,
+        18.833575,
+        55.967912
+      ]
+    },
+    {
+      "id": "sky-star-71",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -53.443571,
+        13.873381,
+        34.297435
+      ]
+    },
+    {
+      "id": "sky-star-72",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -13.311177,
+        52.339241,
+        -36.172039
+      ]
+    },
+    {
+      "id": "sky-star-73",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        31.273418,
+        56.901292,
+        -3.035848
+      ]
+    },
+    {
+      "id": "sky-star-74",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        18.656384,
+        61.11787,
+        -11.897279
+      ]
+    },
+    {
+      "id": "sky-star-75",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        17.04426,
+        62.674784,
+        -2.522817
+      ]
+    },
+    {
+      "id": "sky-star-76",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -29.422067,
+        54.769185,
+        18.965187
+      ]
+    },
+    {
+      "id": "sky-star-77",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -43.441145,
+        41.93758,
+        -24.064628
+      ]
+    },
+    {
+      "id": "sky-star-78",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -1.764409,
+        51.135026,
+        -40.088601
+      ]
+    },
+    {
+      "id": "sky-star-79",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        47.313075,
+        12.343344,
+        42.826567
+      ]
+    },
+    {
+      "id": "sky-star-80",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -41.865952,
+        28.051533,
+        -41.053057
+      ]
+    },
+    {
+      "id": "sky-star-81",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -38.390417,
+        22.792679,
+        47.240551
+      ]
+    },
+    {
+      "id": "sky-star-82",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -16.450786,
+        35.46978,
+        -51.925585
+      ]
+    },
+    {
+      "id": "sky-star-83",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -47.179078,
+        43.739359,
+        9.273785
+      ]
+    },
+    {
+      "id": "sky-star-84",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        27.471873,
+        42.377679,
+        40.919781
+      ]
+    },
+    {
+      "id": "sky-star-85",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        4.539879,
+        24.111109,
+        -60.191726
+      ]
+    },
+    {
+      "id": "sky-star-86",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -56.476909,
+        12.380972,
+        29.699668
+      ]
+    },
+    {
+      "id": "sky-star-87",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -4.585924,
+        55.715252,
+        -33.162932
+      ]
+    },
+    {
+      "id": "sky-star-88",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -40.128798,
+        22.226108,
+        -46.050838
+      ]
+    },
+    {
+      "id": "sky-star-89",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        61.899723,
+        13.024529,
+        14.959478
+      ]
+    },
+    {
+      "id": "sky-star-90",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -40.094621,
+        37.672835,
+        -34.61472
+      ]
+    },
+    {
+      "id": "sky-star-91",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -60.110106,
+        21.663414,
+        11.936151
+      ]
+    },
+    {
+      "id": "sky-star-92",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -49.816552,
+        40.449308,
+        10.352034
+      ]
+    },
+    {
+      "id": "sky-star-93",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        55.88084,
+        30.840217,
+        -12.296862
+      ]
+    },
+    {
+      "id": "sky-star-94",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        26.395115,
+        40.747531,
+        43.219632
+      ]
+    },
+    {
+      "id": "sky-star-95",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -10.757801,
+        29.595313,
+        56.862881
+      ]
+    },
+    {
+      "id": "sky-star-96",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -26.166272,
+        56.04194,
+        -19.990678
+      ]
+    },
+    {
+      "id": "sky-star-97",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        16.76472,
+        61.56079,
+        -12.418264
+      ]
+    },
+    {
+      "id": "sky-star-98",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        42.349864,
+        43.738945,
+        22.768262
+      ]
+    },
+    {
+      "id": "sky-star-99",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        6.610752,
+        59.051839,
+        26.347263
+      ]
+    },
+    {
+      "id": "sky-star-100",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        22.710807,
+        54.990244,
+        26.178088
+      ]
+    },
+    {
+      "id": "sky-star-101",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        9.827738,
+        63.635189,
+        8.886973
+      ]
+    },
+    {
+      "id": "sky-star-102",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        6.923627,
+        37.527717,
+        52.618759
+      ]
+    },
+    {
+      "id": "sky-star-103",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -57.473265,
+        27.844911,
+        -12.103086
+      ]
+    },
+    {
+      "id": "sky-star-104",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -7.591945,
+        61.202711,
+        -20.53267
+      ]
+    },
+    {
+      "id": "sky-star-105",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -28.640533,
+        58.340898,
+        1.029319
+      ]
+    },
+    {
+      "id": "sky-star-106",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        35.948682,
+        47.637539,
+        -25.755721
+      ]
+    },
+    {
+      "id": "sky-star-107",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        12.635249,
+        55.330326,
+        -31.684468
+      ]
+    },
+    {
+      "id": "sky-star-108",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -34.970783,
+        17.521991,
+        -51.913622
+      ]
+    },
+    {
+      "id": "sky-star-109",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -20.504959,
+        61.597425,
+        3.209962
+      ]
+    },
+    {
+      "id": "sky-star-110",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        31.136917,
+        16.912687,
+        54.492692
+      ]
+    },
+    {
+      "id": "sky-star-111",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -11.83919,
+        36.111859,
+        52.732981
+      ]
+    },
+    {
+      "id": "sky-star-112",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        27.398137,
+        16.518061,
+        56.581762
+      ]
+    },
+    {
+      "id": "sky-star-113",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -41.826839,
+        19.111028,
+        45.937829
+      ]
+    },
+    {
+      "id": "sky-star-114",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        47.738069,
+        37.976815,
+        22.446342
+      ]
+    },
+    {
+      "id": "sky-star-115",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -56.035169,
+        16.576617,
+        -28.465341
+      ]
+    },
+    {
+      "id": "sky-star-116",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        57.401868,
+        28.262635,
+        11.456395
+      ]
+    },
+    {
+      "id": "sky-star-117",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        60.181769,
+        11.350688,
+        -21.77881
+      ]
+    },
+    {
+      "id": "sky-star-118",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -43.905518,
+        29.372992,
+        -37.875227
+      ]
+    },
+    {
+      "id": "sky-star-119",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -20.658181,
+        41.76164,
+        -45.323338
+      ]
+    },
+    {
+      "id": "sky-star-120",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        0.190541,
+        31.184835,
+        57.030429
+      ]
+    },
+    {
+      "id": "sky-star-121",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -35.419935,
+        35.455342,
+        41.392596
+      ]
+    },
+    {
+      "id": "sky-star-122",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -52.887746,
+        27.984992,
+        -25.391467
+      ]
+    },
+    {
+      "id": "sky-star-123",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -11.188972,
+        58.851754,
+        25.224551
+      ]
+    },
+    {
+      "id": "sky-star-124",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -52.811412,
+        13.008095,
+        -35.591351
+      ]
+    },
+    {
+      "id": "sky-star-125",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -23.825291,
+        56.972353,
+        20.285624
+      ]
+    },
+    {
+      "id": "sky-star-126",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        44.566473,
+        31.739831,
+        35.09149
+      ]
+    },
+    {
+      "id": "sky-star-127",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -52.330236,
+        37.208668,
+        -10.102548
+      ]
+    },
+    {
+      "id": "sky-star-128",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        16.835378,
+        54.968336,
+        -30.33236
+      ]
+    },
+    {
+      "id": "sky-star-129",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        59.183367,
+        11.627241,
+        -24.230896
+      ]
+    },
+    {
+      "id": "sky-star-130",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        17.273667,
+        32.191557,
+        53.761734
+      ]
+    },
+    {
+      "id": "sky-star-131",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -26.676263,
+        38.431331,
+        -45.126598
+      ]
+    },
+    {
+      "id": "sky-star-132",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        24.053534,
+        19.613371,
+        -57.111673
+      ]
+    },
+    {
+      "id": "sky-star-133",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        55.900458,
+        23.624659,
+        -23.281199
+      ]
+    },
+    {
+      "id": "sky-star-134",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        49.17805,
+        23.786292,
+        -35.224021
+      ]
+    },
+    {
+      "id": "sky-star-135",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -46.528104,
+        23.24753,
+        -38.983174
+      ]
+    },
+    {
+      "id": "sky-star-136",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -48.514879,
+        14.783575,
+        40.654058
+      ]
+    },
+    {
+      "id": "sky-star-137",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -50.031327,
+        40.980616,
+        6.515781
+      ]
+    },
+    {
+      "id": "sky-star-138",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -34.50345,
+        43.108518,
+        34.2953
+      ]
+    },
+    {
+      "id": "sky-star-139",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -40.039298,
+        34.836742,
+        37.526737
+      ]
+    },
+    {
+      "id": "sky-star-140",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        42.872383,
+        34.773795,
+        34.318246
+      ]
+    },
+    {
+      "id": "sky-star-141",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        -8.619581,
+        60.485959,
+        22.18449
+      ]
+    },
+    {
+      "id": "sky-star-142",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        11.784813,
+        24.908614,
+        -58.870019
+      ]
+    },
+    {
+      "id": "sky-star-143",
+      "type": "geometry",
+      "geometry": "star-point",
+      "material": "star",
+      "position": [
+        63.697747,
+        12.384239,
+        -3.771962
+      ]
+    },
+    {
+      "id": "distant-planet",
+      "type": "geometry",
+      "geometry": "distant-planet",
+      "material": "planet",
+      "position": [
+        -48,
+        27,
+        -55
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "planet-ring",
+      "type": "geometry",
+      "geometry": "planet-ring",
+      "material": "planet-ring-core",
+      "position": [
+        -48,
+        27,
+        -55
+      ],
+      "rotation": [
+        0.3,
+        0,
+        -0.25
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "planet-ring-outer",
+      "type": "geometry",
+      "geometry": "planet-ring-outer",
+      "material": "planet-ring-outer",
+      "position": [
+        -48,
+        27,
+        -55
+      ],
+      "rotation": [
+        0.3,
+        0,
+        -0.25
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "planet-ring-inner",
+      "type": "geometry",
+      "geometry": "planet-ring-inner",
+      "material": "planet-ring-inner",
+      "position": [
+        -48,
+        27,
+        -55
+      ],
+      "rotation": [
+        0.3,
+        0,
+        -0.25
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "ground",
+      "type": "box",
+      "size": [
+        76,
+        0.5,
+        82
+      ],
+      "material": "ground",
+      "position": [
+        0,
+        -0.29,
+        0
+      ],
+      "collision": true
+    },
+    {
+      "id": "workspace-floor",
+      "type": "geometry",
+      "geometry": "workspace-floor-rounded",
+      "material": "floor",
+      "position": [
+        0,
+        -0.08,
+        0
+      ],
+      "collision": true,
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "craft-wall",
+      "type": "geometry",
+      "geometry": "craft-wall-rounded",
+      "material": "wall",
+      "position": [
+        0,
+        4,
+        -6.25
+      ],
+      "collision": true,
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "einstein-wall",
+      "type": "geometry",
+      "geometry": "einstein-wall-rounded",
+      "material": "wall",
+      "position": [
+        7.85,
+        4,
+        0.3500000000000001
+      ],
+      "collision": true,
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "glass-left-wall",
+      "type": "geometry",
+      "geometry": "glass-left-wall-rounded",
+      "material": "glass",
+      "position": [
+        -7.9399999999999995,
+        4,
+        0.3500000000000001
+      ],
+      "collision": true,
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "glass-front-left",
+      "type": "geometry",
+      "geometry": "glass-front-left-rounded",
+      "material": "glass",
+      "position": [
+        -7.140000000000001,
+        1.35,
+        6.74
+      ],
+      "collision": true,
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "glass-front-right",
+      "type": "geometry",
+      "geometry": "glass-front-right-rounded",
+      "material": "glass",
+      "position": [
+        -1.5000000000000002,
+        1.35,
+        6.74
+      ],
+      "collision": true,
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "glass-front-garage-east",
+      "type": "geometry",
+      "geometry": "glass-front-garage-east-rounded",
+      "material": "glass",
+      "position": [
+        5.85,
+        1.35,
+        6.74
+      ],
+      "collision": true,
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "glass-front-top",
+      "type": "geometry",
+      "geometry": "glass-front-top-rounded",
+      "material": "glass",
+      "position": [
+        -0.08999999999999986,
+        5.35,
+        6.74
+      ],
+      "collision": true,
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "door-header-trim",
+      "type": "box",
+      "size": [
+        16,
+        0.03,
+        0.16
+      ],
+      "material": "glass-trim",
+      "position": [
+        0,
+        7.985,
+        6.74
+      ],
+      "collision": false
+    },
+    {
+      "id": "door-side-trim-left",
+      "type": "box",
+      "size": [
+        0.03,
+        8,
+        0.16
+      ],
+      "material": "glass-trim",
+      "position": [
+        -7.94,
+        4,
+        6.74
+      ],
+      "collision": false
+    },
+    {
+      "id": "door-side-trim-right",
+      "type": "box",
+      "size": [
+        0.03,
+        8,
+        0.16
+      ],
+      "material": "glass-trim",
+      "position": [
+        7.85,
+        4,
+        6.74
+      ],
+      "collision": false
+    },
+    {
+      "id": "glass-left-base-trim",
+      "type": "box",
+      "size": [
+        0.16,
+        0.03,
+        12.899999999999999
+      ],
+      "material": "glass-trim",
+      "position": [
+        -7.9399999999999995,
+        0.015,
+        0.3500000000000001
+      ],
+      "collision": false
+    },
+    {
+      "id": "glass-front-base-trim-left",
+      "type": "box",
+      "size": [
+        1.4799999999999995,
+        0.03,
+        0.16
+      ],
+      "material": "glass-trim",
+      "position": [
+        -7.140000000000001,
+        0.015,
+        6.74
+      ],
+      "collision": false
+    },
+    {
+      "id": "glass-front-base-trim-right",
+      "type": "box",
+      "size": [
+        5,
+        0.03,
+        0.16
+      ],
+      "material": "glass-trim",
+      "position": [
+        -1.5000000000000002,
+        0.015,
+        6.74
+      ],
+      "collision": false
+    },
+    {
+      "id": "glass-front-base-trim-garage-east",
+      "type": "box",
+      "size": [
+        3.7000000000000006,
+        0.03,
+        0.16
+      ],
+      "material": "glass-trim",
+      "position": [
+        5.85,
+        0.015,
+        6.74
+      ],
+      "collision": false
+    },
+    {
+      "id": "formula-left-overlay",
+      "type": "geometry",
+      "geometry": "formula-left-plane",
+      "material": "formula-left",
+      "position": [
+        -7.872,
+        1.9,
+        -2.9688999999999997
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "tessiox-wall",
+      "type": "web-surface",
+      "position": [
+        -7.862,
+        1.9,
+        2.4626
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "size": [
+        5.112,
+        2.8755
+      ],
+      "webSurface": {
+        "source": {
+          "type": "app",
+          "app": "tessiox-wall"
+        },
+        "target": {
+          "type": "plane",
+          "size": [
+            5.112,
+            2.8755
+          ]
+        },
+        "presentation": {
+          "type": "texture",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "fit": "contain",
+          "side": "double",
+          "transparent": true,
+          "opacity": 1,
+          "emissive": {
+            "color": "#ffffff",
+            "intensity": 1,
+            "useTexture": true
+          }
+        },
+        "interaction": {
+          "pointer": true,
+          "keyboard": true,
+          "scroll": true
+        },
+        "fallback": {
+          "type": "snapshot",
+          "image": "./assets/images/tessiox-glass.png"
+        },
+        "framePolicy": {
+          "mode": "on-change"
+        }
+      }
+    },
+    {
+      "id": "painting-frame",
+      "type": "box",
+      "size": [
+        1.58,
+        1.58,
+        0.035
+      ],
+      "material": "frame",
+      "position": [
+        7.630000000000001,
+        1.65,
+        -2.8
+      ],
+      "collision": false,
+      "rotation": [
+        0,
+        -1.5707963267948966,
+        0
+      ]
+    },
+    {
+      "id": "einstein-painting",
+      "type": "box",
+      "size": [
+        1.52,
+        1.52,
+        0.012
+      ],
+      "material": "painting",
+      "position": [
+        7.6000000000000005,
+        1.65,
+        -2.8
+      ],
+      "collision": false,
+      "rotation": [
+        0,
+        -1.5707963267948966,
+        0
+      ]
+    },
+    {
+      "id": "desk-top",
+      "type": "geometry",
+      "geometry": "desk-sculpted",
+      "material": "desk",
+      "position": [
+        -4.6,
+        0.77,
+        -4.449999999999999
+      ],
+      "collision": true,
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "desk-leg-l-b",
+      "type": "geometry",
+      "material": "legs",
+      "position": [
+        -5.699999999999999,
+        0.365,
+        -4.779999999999999
+      ],
+      "collision": true,
+      "geometry": "desk-leg-shared",
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "desk-leg-l-f",
+      "type": "geometry",
+      "material": "legs",
+      "position": [
+        -5.699999999999999,
+        0.365,
+        -4.119999999999999
+      ],
+      "collision": true,
+      "geometry": "desk-leg-shared",
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "desk-leg-r-b",
+      "type": "geometry",
+      "material": "legs",
+      "position": [
+        -3.4999999999999996,
+        0.365,
+        -4.779999999999999
+      ],
+      "collision": true,
+      "geometry": "desk-leg-shared",
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "desk-leg-r-f",
+      "type": "geometry",
+      "material": "legs",
+      "position": [
+        -3.4999999999999996,
+        0.365,
+        -4.119999999999999
+      ],
+      "collision": true,
+      "geometry": "desk-leg-shared",
+      "collisionPolicy": "bounds"
+    },
+    {
+      "id": "pc-tower",
+      "type": "geometry",
+      "geometry": "pc-tower-rounded",
+      "material": "case",
+      "position": [
+        -5.619999999999999,
+        1.045,
+        -4.569999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-monitor",
+      "type": "geometry",
+      "geometry": "pc-monitor-rounded",
+      "material": "case",
+      "position": [
+        -4.84,
+        1.19,
+        -4.719999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-monitor-screen",
+      "type": "geometry",
+      "material": "screen",
+      "position": [
+        -4.84,
+        1.19,
+        -4.697999999999999
+      ],
+      "collision": false,
+      "geometry": "monitor-glass"
+    },
+    {
+      "id": "pc-monitor-neck",
+      "type": "geometry",
+      "material": "hardware-trim",
+      "position": [
+        -4.84,
+        0.835,
+        -4.719999999999999
+      ],
+      "collision": false,
+      "geometry": "monitor-neck-sweep"
+    },
+    {
+      "id": "pc-monitor-foot",
+      "type": "geometry",
+      "material": "hardware-trim",
+      "position": [
+        -4.84,
+        0.8225,
+        -4.719999999999999
+      ],
+      "collision": false,
+      "geometry": "monitor-foot-beveled"
+    },
+    {
+      "id": "pc-keyboard",
+      "type": "geometry",
+      "material": "case",
+      "position": [
+        -4.84,
+        0.823,
+        -4.299999999999999
+      ],
+      "collision": false,
+      "geometry": "keyboard-chassis"
+    },
+    {
+      "id": "workspace-divergence-meter",
+      "type": "model",
+      "asset": "divergenceMeterSteinsGate",
+      "position": [
+        -3.83,
+        0.823,
+        -4.47
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "workspace-fill",
+      "type": "light",
+      "lightType": "point",
+      "color": "#eef1ff",
+      "intensity": 5.2,
+      "range": 22,
+      "castShadow": false,
+      "position": [
+        0,
+        7.1,
+        1.8
+      ]
+    },
+    {
+      "id": "ae86-display-car",
+      "type": "model",
+      "asset": "ae86Trueno",
+      "position": [
+        2.4999999999999996,
+        0.424278423,
+        2.7364437264999997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-fascia",
+      "type": "geometry",
+      "geometry": "tower-fascia-extrude",
+      "material": "hardware-trim",
+      "position": [
+        -5.619999999999999,
+        1.045,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-fascia-recess",
+      "type": "geometry",
+      "geometry": "tower-recess",
+      "material": "hardware-inset",
+      "position": [
+        -5.619999999999999,
+        1.045,
+        -4.358999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-power-light",
+      "type": "geometry",
+      "geometry": "tower-power-light",
+      "material": "power-indicator",
+      "position": [
+        -5.619999999999999,
+        1.2,
+        -4.348999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-0",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -5.0104999999999995,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-1",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9795,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-2",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9485,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-3",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9174999999999995,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-4",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8865,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-5",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8555,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-6",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8245,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-7",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7935,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-8",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7625,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-9",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7315,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-10",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7005,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-0-11",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.6695,
+        0.838,
+        -4.353999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-0",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -5.0104999999999995,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-1",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9795,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-2",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9485,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-3",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9174999999999995,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-4",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8865,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-5",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8555,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-6",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8245,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-7",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7935,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-8",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7625,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-9",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7315,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-10",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7005,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-1-11",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.6695,
+        0.838,
+        -4.328999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-0",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -5.0104999999999995,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-1",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9795,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-2",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9485,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-3",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9174999999999995,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-4",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8865,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-5",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8555,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-6",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8245,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-7",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7935,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-8",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7625,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-9",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7315,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-10",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7005,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-2-11",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.6695,
+        0.838,
+        -4.303999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-0",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -5.0104999999999995,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-1",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9795,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-2",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9485,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-3",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.9174999999999995,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-4",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8865,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-5",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8555,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-6",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.8245,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-7",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7935,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-8",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7625,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-9",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7315,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-10",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.7005,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-key-3-11",
+      "type": "geometry",
+      "geometry": "pc-keycap-shared",
+      "material": "keycap",
+      "position": [
+        -4.6695,
+        0.838,
+        -4.278999999999999
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-spacebar",
+      "type": "geometry",
+      "geometry": "pc-spacebar",
+      "material": "keycap",
+      "position": [
+        -4.84,
+        0.838,
+        -4.254
+      ],
+      "collision": false
+    },
+    {
+      "id": "pc-desktop-web",
+      "type": "web-surface",
+      "position": [
+        -4.84,
+        1.19,
+        -4.691999999999998
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.604,
+        0.33975
+      ],
+      "interaction": {
+        "action": "open-web-popup",
+        "params": {
+          "app": "desktop"
+        }
+      },
+      "webSurface": {
+        "source": {
+          "type": "app",
+          "app": "desktop"
+        },
+        "target": {
+          "type": "plane",
+          "size": [
+            0.604,
+            0.33975
+          ]
+        },
+        "presentation": {
+          "type": "texture",
+          "resolution": [
+            1280,
+            720
+          ],
+          "fit": "contain",
+          "side": "double",
+          "emissive": {
+            "color": "#ffffff",
+            "intensity": 0.8,
+            "useTexture": true
+          }
+        },
+        "fallback": {
+          "type": "snapshot",
+          "image": "./assets/images/desktop-screen.png"
+        },
+        "framePolicy": {
+          "mode": "on-change"
+        }
+      }
+    },
+    {
+      "id": "level2-slab-west",
+      "type": "box",
+      "size": [
+        11.98,
+        0.22,
+        12.78
+      ],
+      "position": [
+        -1.8900000000000001,
+        3.89,
+        0.29000000000000004
+      ],
+      "material": "upper-slab",
+      "collision": true
+    },
+    {
+      "id": "level2-slab-east",
+      "type": "box",
+      "size": [
+        0.40000000000000036,
+        0.22,
+        12.78
+      ],
+      "position": [
+        7.5,
+        3.89,
+        0.29000000000000004
+      ],
+      "material": "upper-slab",
+      "collision": true
+    },
+    {
+      "id": "level2-slab-back",
+      "type": "box",
+      "size": [
+        3.2,
+        0.22,
+        6.499999999999999
+      ],
+      "position": [
+        5.699999999999999,
+        3.89,
+        -2.85
+      ],
+      "material": "upper-slab",
+      "collision": true
+    },
+    {
+      "id": "level2-slab-front",
+      "type": "box",
+      "size": [
+        3.2,
+        0.22,
+        1.4300000000000006
+      ],
+      "position": [
+        5.699999999999999,
+        3.89,
+        5.965
+      ],
+      "material": "upper-slab",
+      "collision": true
+    },
+    {
+      "id": "stair-flight-lower",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "stairs",
+        "width": 1.25,
+        "height": 2,
+        "steps": 10,
+        "depth": 3.5999999999999996,
+        "position": [
+          4.925,
+          0,
+          5.249999999999999
+        ],
+        "rotationY": 3.141592653589793,
+        "treadThickness": 0.08,
+        "riserThickness": 0.04,
+        "closedRisers": true,
+        "bevel": 0.008,
+        "bevelSegments": 3
+      },
+      "material": "stair-tread",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "stair-flight-upper",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "stairs",
+        "width": 1.25,
+        "height": 2,
+        "steps": 10,
+        "depth": 3.5999999999999996,
+        "position": [
+          6.475,
+          2,
+          1.6499999999999995
+        ],
+        "rotationY": 0,
+        "treadThickness": 0.08,
+        "riserThickness": 0.04,
+        "closedRisers": true,
+        "bevel": 0.008,
+        "bevelSegments": 3
+      },
+      "material": "stair-tread",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "stair-half-landing",
+      "type": "box",
+      "size": [
+        3.2,
+        0.16,
+        1.25
+      ],
+      "position": [
+        5.699999999999999,
+        1.92,
+        1.0249999999999995
+      ],
+      "material": "stair-tread",
+      "collision": true
+    },
+    {
+      "id": "stair-rail-lower-outer",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              4.3,
+              0,
+              5.249999999999999
+            ],
+            [
+              4.3,
+              2,
+              1.6499999999999995
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "stair-rail-lower-inner",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              5.55,
+              0,
+              5.249999999999999
+            ],
+            [
+              5.55,
+              2,
+              1.6499999999999995
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "stair-rail-upper-inner",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              5.85,
+              2,
+              1.6499999999999995
+            ],
+            [
+              5.85,
+              4,
+              5.249999999999999
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "stair-rail-upper-outer",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              7.1,
+              2,
+              1.6499999999999995
+            ],
+            [
+              7.1,
+              4,
+              5.249999999999999
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "stair-rail-landing-back",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              4.1,
+              2,
+              0.39999999999999947
+            ],
+            [
+              7.3,
+              2,
+              0.39999999999999947
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "stair-rail-landing-left",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              4.1,
+              2,
+              0.39999999999999947
+            ],
+            [
+              4.1,
+              2,
+              1.6499999999999995
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "stair-rail-landing-right",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              7.3,
+              2,
+              0.39999999999999947
+            ],
+            [
+              7.3,
+              2,
+              1.6499999999999995
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "level2-guard-west",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        1.1,
+        4.85
+      ],
+      "position": [
+        4.0775,
+        4.55,
+        2.8249999999999993
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "level2-guard-cap-west",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        0.045,
+        4.85
+      ],
+      "position": [
+        4.0775,
+        5.1225,
+        2.8249999999999993
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "level2-guard-east",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        1.1,
+        4.85
+      ],
+      "position": [
+        7.3225,
+        4.55,
+        2.8249999999999993
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "level2-guard-cap-east",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        0.045,
+        4.85
+      ],
+      "position": [
+        7.3225,
+        5.1225,
+        2.8249999999999993
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "level2-guard-back",
+      "type": "box",
+      "size": [
+        3.29,
+        1.1,
+        0.044999999999999984
+      ],
+      "position": [
+        5.699999999999999,
+        4.55,
+        0.3774999999999995
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "level2-guard-cap-back",
+      "type": "box",
+      "size": [
+        3.29,
+        0.045,
+        0.044999999999999984
+      ],
+      "position": [
+        5.699999999999999,
+        5.1225,
+        0.3774999999999995
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "level2-guard-front-west",
+      "type": "box",
+      "size": [
+        0.20000000000000018,
+        1.1,
+        0.04499999999999993
+      ],
+      "position": [
+        4.199999999999999,
+        4.55,
+        5.272499999999999
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "level2-guard-cap-front-west",
+      "type": "box",
+      "size": [
+        0.20000000000000018,
+        0.045,
+        0.04499999999999993
+      ],
+      "position": [
+        4.199999999999999,
+        5.1225,
+        5.272499999999999
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "level2-guard-front-east",
+      "type": "box",
+      "size": [
+        0.20000000000000018,
+        1.1,
+        0.04499999999999993
+      ],
+      "position": [
+        7.199999999999999,
+        4.55,
+        5.272499999999999
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "level2-guard-cap-front-east",
+      "type": "box",
+      "size": [
+        0.20000000000000018,
+        0.045,
+        0.04499999999999993
+      ],
+      "position": [
+        7.199999999999999,
+        5.1225,
+        5.272499999999999
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "roof-deck-west",
+      "type": "box",
+      "size": [
+        12.1,
+        0.22,
+        13.2
+      ],
+      "position": [
+        -1.9500000000000002,
+        7.89,
+        0.20000000000000018
+      ],
+      "material": "upper-slab",
+      "collision": true
+    },
+    {
+      "id": "roof-deck-east",
+      "type": "box",
+      "size": [
+        0.7000000000000002,
+        0.22,
+        13.2
+      ],
+      "position": [
+        7.65,
+        7.89,
+        0.20000000000000018
+      ],
+      "material": "upper-slab",
+      "collision": true
+    },
+    {
+      "id": "roof-deck-back",
+      "type": "box",
+      "size": [
+        3.2,
+        0.22,
+        6.799999999999999
+      ],
+      "position": [
+        5.699999999999999,
+        7.89,
+        -3
+      ],
+      "material": "upper-slab",
+      "collision": true
+    },
+    {
+      "id": "roof-deck-front",
+      "type": "box",
+      "size": [
+        3.2,
+        0.22,
+        1.5500000000000007
+      ],
+      "position": [
+        5.699999999999999,
+        7.89,
+        6.0249999999999995
+      ],
+      "material": "upper-slab",
+      "collision": true
+    },
+    {
+      "id": "roof-stair-flight-lower",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "stairs",
+        "width": 1.25,
+        "height": 2,
+        "steps": 10,
+        "depth": 3.5999999999999996,
+        "position": [
+          4.925,
+          4,
+          5.249999999999999
+        ],
+        "rotationY": 3.141592653589793,
+        "treadThickness": 0.08,
+        "riserThickness": 0.04,
+        "closedRisers": true,
+        "bevel": 0.008,
+        "bevelSegments": 3
+      },
+      "material": "stair-tread",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "roof-stair-flight-upper",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "stairs",
+        "width": 1.25,
+        "height": 2,
+        "steps": 10,
+        "depth": 3.5999999999999996,
+        "position": [
+          6.475,
+          6,
+          1.6499999999999995
+        ],
+        "rotationY": 0,
+        "treadThickness": 0.08,
+        "riserThickness": 0.04,
+        "closedRisers": true,
+        "bevel": 0.008,
+        "bevelSegments": 3
+      },
+      "material": "stair-tread",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "roof-stair-half-landing",
+      "type": "box",
+      "size": [
+        3.2,
+        0.16,
+        1.25
+      ],
+      "position": [
+        5.699999999999999,
+        5.92,
+        1.0249999999999995
+      ],
+      "material": "stair-tread",
+      "collision": true
+    },
+    {
+      "id": "roof-stair-rail-lower-outer",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              4.3,
+              4,
+              5.249999999999999
+            ],
+            [
+              4.3,
+              6,
+              1.6499999999999995
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "roof-stair-rail-lower-inner",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              5.55,
+              4,
+              5.249999999999999
+            ],
+            [
+              5.55,
+              6,
+              1.6499999999999995
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "roof-stair-rail-upper-inner",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              5.85,
+              6,
+              1.6499999999999995
+            ],
+            [
+              5.85,
+              8,
+              5.249999999999999
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "roof-stair-rail-upper-outer",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              7.1,
+              6,
+              1.6499999999999995
+            ],
+            [
+              7.1,
+              8,
+              5.249999999999999
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "roof-stair-rail-landing-back",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              4.1,
+              6,
+              0.39999999999999947
+            ],
+            [
+              7.3,
+              6,
+              0.39999999999999947
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "roof-stair-rail-landing-left",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              4.1,
+              6,
+              0.39999999999999947
+            ],
+            [
+              4.1,
+              6,
+              1.6499999999999995
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "roof-stair-rail-landing-right",
+      "type": "construction",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "construction": {
+        "type": "railing",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              7.3,
+              6,
+              0.39999999999999947
+            ],
+            [
+              7.3,
+              6,
+              1.6499999999999995
+            ]
+          ]
+        },
+        "height": 1.1,
+        "postSpacing": 0.65,
+        "postWidth": 0.045,
+        "railRadius": 0.027,
+        "railSegments": 8,
+        "midRailHeight": 0.55
+      },
+      "material": "stair-rail",
+      "collision": true,
+      "collisionPolicy": "semantic"
+    },
+    {
+      "id": "roof-opening-guard-west",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        1.1,
+        4.85
+      ],
+      "position": [
+        4.0775,
+        8.55,
+        2.8249999999999993
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "roof-opening-guard-cap-west",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        0.045,
+        4.85
+      ],
+      "position": [
+        4.0775,
+        9.1225,
+        2.8249999999999993
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "roof-opening-guard-east",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        1.1,
+        4.85
+      ],
+      "position": [
+        7.3225,
+        8.55,
+        2.8249999999999993
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "roof-opening-guard-cap-east",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        0.045,
+        4.85
+      ],
+      "position": [
+        7.3225,
+        9.1225,
+        2.8249999999999993
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "roof-opening-guard-back",
+      "type": "box",
+      "size": [
+        3.29,
+        1.1,
+        0.044999999999999984
+      ],
+      "position": [
+        5.699999999999999,
+        8.55,
+        0.3774999999999995
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "roof-opening-guard-cap-back",
+      "type": "box",
+      "size": [
+        3.29,
+        0.045,
+        0.044999999999999984
+      ],
+      "position": [
+        5.699999999999999,
+        9.1225,
+        0.3774999999999995
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "roof-opening-guard-front-west",
+      "type": "box",
+      "size": [
+        1.75,
+        1.1,
+        0.04499999999999993
+      ],
+      "position": [
+        4.975,
+        8.55,
+        5.272499999999999
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "roof-opening-guard-cap-front-west",
+      "type": "box",
+      "size": [
+        1.75,
+        0.045,
+        0.04499999999999993
+      ],
+      "position": [
+        4.975,
+        9.1225,
+        5.272499999999999
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "roof-opening-guard-front-east",
+      "type": "box",
+      "size": [
+        0.20000000000000018,
+        1.1,
+        0.04499999999999993
+      ],
+      "position": [
+        7.199999999999999,
+        8.55,
+        5.272499999999999
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "roof-opening-guard-cap-front-east",
+      "type": "box",
+      "size": [
+        0.20000000000000018,
+        0.045,
+        0.04499999999999993
+      ],
+      "position": [
+        7.199999999999999,
+        9.1225,
+        5.272499999999999
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "roof-perimeter-guard-west",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        1.1,
+        13.2
+      ],
+      "position": [
+        -7.9775,
+        8.55,
+        0.20000000000000018
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "roof-perimeter-guard-cap-west",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        0.045,
+        13.2
+      ],
+      "position": [
+        -7.9775,
+        9.1225,
+        0.20000000000000018
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "roof-perimeter-guard-east",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        1.1,
+        13.2
+      ],
+      "position": [
+        7.9775,
+        8.55,
+        0.20000000000000018
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "roof-perimeter-guard-cap-east",
+      "type": "box",
+      "size": [
+        0.04499999999999993,
+        0.045,
+        13.2
+      ],
+      "position": [
+        7.9775,
+        9.1225,
+        0.20000000000000018
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "roof-perimeter-guard-back",
+      "type": "box",
+      "size": [
+        15.91,
+        1.1,
+        0.04499999999999993
+      ],
+      "position": [
+        0,
+        8.55,
+        -6.3774999999999995
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "roof-perimeter-guard-cap-back",
+      "type": "box",
+      "size": [
+        15.91,
+        0.045,
+        0.04499999999999993
+      ],
+      "position": [
+        0,
+        9.1225,
+        -6.3774999999999995
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "roof-perimeter-guard-front",
+      "type": "box",
+      "size": [
+        15.91,
+        1.1,
+        0.04499999999999993
+      ],
+      "position": [
+        0,
+        8.55,
+        6.7775
+      ],
+      "material": "stair-guard-glass",
+      "collision": true
+    },
+    {
+      "id": "roof-perimeter-guard-cap-front",
+      "type": "box",
+      "size": [
+        15.91,
+        0.045,
+        0.04499999999999993
+      ],
+      "position": [
+        0,
+        9.1225,
+        6.7775
+      ],
+      "material": "stair-rail",
+      "collision": false
+    },
+    {
+      "id": "cladding-back-interior-l1",
+      "type": "model",
+      "asset": "cladding-back-interior-l1",
+      "position": [
+        -0.08999999999999986,
+        0.012,
+        -6.098
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "cladding-right-interior-l1",
+      "type": "model",
+      "asset": "cladding-right-interior-l1",
+      "position": [
+        7.698,
+        0.012,
+        0.31099999999999994
+      ],
+      "rotation": [
+        0,
+        -1.5707963267948966,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "cladding-back-interior-l2",
+      "type": "model",
+      "asset": "cladding-back-interior-l2",
+      "position": [
+        -0.08999999999999986,
+        4.012,
+        -6.098
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "cladding-right-interior-l2",
+      "type": "model",
+      "asset": "cladding-right-interior-l2",
+      "position": [
+        7.698,
+        4.012,
+        0.31099999999999994
+      ],
+      "rotation": [
+        0,
+        -1.5707963267948966,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "cladding-back-exterior",
+      "type": "model",
+      "asset": "cladding-back-exterior",
+      "position": [
+        0,
+        0.012,
+        -6.401999999999999
+      ],
+      "rotation": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "cladding-right-exterior",
+      "type": "model",
+      "asset": "cladding-right-exterior",
+      "position": [
+        8.002,
+        0.012,
+        0.3500000000000001
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "ceiling-ceiling-l1-west",
+      "type": "model",
+      "asset": "ceiling-ceiling-l1-west",
+      "position": [
+        -1.8900000000000001,
+        3.778,
+        0.29000000000000004
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "ceiling-ceiling-l1-east",
+      "type": "model",
+      "asset": "ceiling-ceiling-l1-east",
+      "position": [
+        7.5,
+        3.778,
+        0.29000000000000004
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "ceiling-ceiling-l1-back",
+      "type": "model",
+      "asset": "ceiling-ceiling-l1-back",
+      "position": [
+        5.699999999999999,
+        3.778,
+        -2.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "ceiling-ceiling-l1-front",
+      "type": "model",
+      "asset": "ceiling-ceiling-l1-front",
+      "position": [
+        5.699999999999999,
+        3.778,
+        5.965
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "ceiling-fan-level1-body",
+      "type": "model",
+      "asset": "ceilingFanBody",
+      "position": [
+        -1.8,
+        3.75,
+        -1.9
+      ],
+      "collision": false
+    },
+    {
+      "id": "ceiling-fan-level1-rotor",
+      "type": "model",
+      "asset": "ceilingFanRotor",
+      "position": [
+        -1.8,
+        3.75,
+        -1.9
+      ],
+      "collision": false,
+      "components": [
+        {
+          "type": "anyo.animation",
+          "id": "fan-spin",
+          "autoplay": true,
+          "mode": "property-tracks",
+          "tracks": [
+            {
+              "property": "rotation.y",
+              "target": "transform.rotation.y",
+              "from": 0,
+              "to": 6.283185307179586,
+              "duration": 0.45,
+              "loop": "repeat",
+              "easing": "linear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ceiling-fan-level2-body",
+      "type": "model",
+      "asset": "ceilingFanBody",
+      "position": [
+        -1.2,
+        7.75,
+        -1.7
+      ],
+      "collision": false
+    },
+    {
+      "id": "ceiling-fan-level2-rotor",
+      "type": "model",
+      "asset": "ceilingFanRotor",
+      "position": [
+        -1.2,
+        7.75,
+        -1.7
+      ],
+      "collision": false,
+      "components": [
+        {
+          "type": "anyo.animation",
+          "id": "fan-spin",
+          "autoplay": true,
+          "mode": "property-tracks",
+          "tracks": [
+            {
+              "property": "rotation.y",
+              "target": "transform.rotation.y",
+              "from": 0,
+              "to": 6.283185307179586,
+              "duration": 0.45,
+              "loop": "repeat",
+              "easing": "linear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aircon-level2-back",
+      "type": "model",
+      "asset": "aircon",
+      "position": [
+        -5.15,
+        6.95,
+        -6.01
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "second-floor-zangetsu",
+      "type": "model",
+      "asset": "tensaZangetsu",
+      "position": [
+        -4.704,
+        5.886,
+        -5.863
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "rooftop-telescope",
+      "type": "model",
+      "asset": "rooftopTelescope",
+      "position": [
+        -4.8,
+        8,
+        -3.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "rooftop-telescope-pick",
+      "type": "box",
+      "position": [
+        -4.8,
+        9,
+        -3.8
+      ],
+      "size": [
+        1.45,
+        2.08,
+        1.5
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false,
+      "interaction": {
+        "action": "open-web-popup",
+        "params": {
+          "app": "observatory",
+          "title": "Rooftop observatory"
+        },
+        "cursor": "pointer",
+        "distance": 8
+      }
+    },
+    {
+      "id": "rooftop-coffee-table",
+      "type": "model",
+      "asset": "rooftopCoffeeTable",
+      "position": [
+        5.1,
+        8.0,
+        -2.55
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "rooftop-coffee-machine",
+      "type": "model",
+      "asset": "rooftopCoffeeMachine",
+      "position": [
+        5.1,
+        8.848,
+        -2.55
+      ],
+      "rotation": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "rooftop-street-light-front-west",
+      "type": "model",
+      "asset": "rooftopStreetLight",
+      "position": [
+        -7.45,
+        8.0,
+        5.95
+      ],
+      "rotation": [
+        0,
+        2.0274017986873907,
+        0
+      ],
+      "collision": false,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "rooftop-street-light-front-west-light",
+      "type": "light",
+      "lightType": "point",
+      "color": "#ffe1b3",
+      "intensity": 16,
+      "range": 10,
+      "castShadow": false,
+      "position": [
+        -7.455,
+        11.1,
+        6.45
+      ]
+    },
+    {
+      "id": "rooftop-street-light-back-east",
+      "type": "model",
+      "asset": "rooftopStreetLight",
+      "position": [
+        7.45,
+        8.0,
+        -5.95
+      ],
+      "rotation": [
+        0,
+        -0.6047795528131809,
+        0
+      ],
+      "collision": false,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "rooftop-street-light-back-east-light",
+      "type": "light",
+      "lightType": "point",
+      "color": "#ffe1b3",
+      "intensity": 16,
+      "range": 10,
+      "castShadow": false,
+      "position": [
+        7.445,
+        11.1,
+        -5.45
+      ]
+    },
+    {
+      "id": "observatory-moon",
+      "type": "sphere",
+      "radius": 1.05,
+      "segments": 64,
+      "rings": 40,
+      "position": [
+        0,
+        -68,
+        0
+      ],
+      "material": "observatory-moon",
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "observatory-moon-phase-light",
+      "type": "light",
+      "lightType": "point",
+      "color": "#fff7e9",
+      "intensity": 24,
+      "range": 9,
+      "castShadow": false,
+      "position": [
+        0,
+        -72.5,
+        0
+      ]
+    },
+    {
+      "id": "observatory-sun",
+      "type": "group",
+      "position": [
+        0,
+        -70,
+        0
+      ],
+      "collision": false,
+      "children": [
+        {
+          "id": "sun-core",
+          "type": "sphere",
+          "radius": 1.35,
+          "segments": 48,
+          "rings": 32,
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "material": "observatory-sun",
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "halo-1",
+          "type": "geometry",
+          "geometry": "observatory-sun-halo-1",
+          "material": "observatory-sun-halo",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "halo-2",
+          "type": "geometry",
+          "geometry": "observatory-sun-halo-2",
+          "material": "observatory-sun-halo",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "halo-3",
+          "type": "geometry",
+          "geometry": "observatory-sun-halo-3",
+          "material": "observatory-sun-halo",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-world-clouds",
+      "type": "group",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "collision": false,
+      "children": [
+        {
+          "id": "observatory-cloud-card-1-1",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-1-1",
+          "material": "observatory-cloud-1",
+          "position": [
+            16.037982,
+            23.15,
+            49.359833
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-1-2",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-1-2",
+          "material": "observatory-cloud-2",
+          "position": [
+            16.717819,
+            24.85,
+            51.452158
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-2-1",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-2-1",
+          "material": "observatory-cloud-2",
+          "position": [
+            50.698271,
+            31.15,
+            25.832059
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-2-2",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-2-2",
+          "material": "observatory-cloud-3",
+          "position": [
+            52.658486,
+            32.85,
+            26.830839
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-3-1",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-3-1",
+          "material": "observatory-cloud-3",
+          "position": [
+            50.319985,
+            19.15,
+            -19.316032
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-3-2",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-3-2",
+          "material": "observatory-cloud-1",
+          "position": [
+            52.373862,
+            20.85,
+            -20.104442
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-4-1",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-4-1",
+          "material": "observatory-cloud-1",
+          "position": [
+            23.014063,
+            35.15,
+            -54.217736
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-4-2",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-4-2",
+          "material": "observatory-cloud-2",
+          "position": [
+            23.873672,
+            36.85,
+            -56.242847
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-5-1",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-5-1",
+          "material": "observatory-cloud-2",
+          "position": [
+            -26.45,
+            28.15,
+            -45.812744
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-5-2",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-5-2",
+          "material": "observatory-cloud-3",
+          "position": [
+            -27.55,
+            29.85,
+            -47.718
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-6-1",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-6-1",
+          "material": "observatory-cloud-3",
+          "position": [
+            -54.467287,
+            21.15,
+            -12.574764
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-6-2",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-6-2",
+          "material": "observatory-cloud-1",
+          "position": [
+            -56.610901,
+            22.85,
+            -13.069656
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-7-1",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-7-1",
+          "material": "observatory-cloud-1",
+          "position": [
+            -45.773897,
+            33.15,
+            37.066971
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-7-2",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-7-2",
+          "material": "observatory-cloud-2",
+          "position": [
+            -47.483618,
+            34.85,
+            38.451476
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-8-1",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-8-1",
+          "material": "observatory-cloud-2",
+          "position": [
+            -11.829981,
+            17.15,
+            47.447461
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "observatory-cloud-card-8-2",
+          "type": "geometry",
+          "geometry": "observatory-cloud-card-8-2",
+          "material": "observatory-cloud-3",
+          "position": [
+            -12.362209,
+            18.85,
+            49.582112
+          ],
+          "collision": false,
+          "castShadow": false,
+          "receiveShadow": false
+        }
+      ],
+      "components": [
+        {
+          "type": "anyo.animation",
+          "id": "cloud-drift",
+          "autoplay": true,
+          "mode": "property-tracks",
+          "tracks": [
+            {
+              "property": "rotation.y",
+              "target": "transform.rotation.y",
+              "from": 0,
+              "to": 6.283185307179586,
+              "duration": 480,
+              "loop": "repeat",
+              "easing": "linear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pose-monobloc",
+      "type": "model",
+      "asset": "poseMonobloc",
+      "position": [
+        -4.6,
+        0.001,
+        -3.2
+      ],
+      "rotation": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "pose-monobloc-collision",
+      "type": "box",
+      "position": [
+        -4.6,
+        0.455,
+        -3.169
+      ],
+      "size": [
+        0.6,
+        0.91,
+        0.65
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": true,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "pose-monobloc-pick",
+      "type": "box",
+      "position": [
+        -4.6,
+        0.455,
+        -3.169
+      ],
+      "size": [
+        0.61,
+        0.91,
+        0.66
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false,
+      "interaction": {
+        "action": "character-pose",
+        "cursor": "pointer",
+        "distance": 10,
+        "params": {
+          "pose": "sit",
+          "anchor": [
+            -4.6,
+            0.53,
+            -3.15
+          ],
+          "yaw": 0,
+          "transition": 0.35
+        }
+      }
+    },
+    {
+      "id": "pose-bed",
+      "type": "model",
+      "asset": "poseBedSagara",
+      "position": [
+        -5.313,
+        4.62,
+        -3.05
+      ],
+      "rotation": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "pose-bed-collision",
+      "type": "box",
+      "position": [
+        -5.15,
+        4.29,
+        -5.03
+      ],
+      "size": [
+        2.35,
+        0.62,
+        1.72
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": true,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "pose-bed-pick",
+      "type": "box",
+      "position": [
+        -5.15,
+        4.56,
+        -5.03
+      ],
+      "size": [
+        2.48,
+        1.02,
+        1.86
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false,
+      "interaction": {
+        "action": "character-pose",
+        "cursor": "pointer",
+        "distance": 10,
+        "params": {
+          "pose": "lie",
+          "anchor": [
+            -5.15,
+            4.5,
+            -5.03
+          ],
+          "yaw": 180,
+          "transition": 0.6
+        }
+      }
+    },
+    {
+      "id": "pose-rooftop-bench",
+      "type": "model",
+      "asset": "poseWoodenBench",
+      "position": [
+        -4.6,
+        7.996834,
+        4.55
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "pose-rooftop-bench-collision",
+      "type": "box",
+      "position": [
+        -4.598,
+        8.474,
+        4.602
+      ],
+      "size": [
+        1.5,
+        0.948,
+        0.91
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": true,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "pose-rooftop-bench-pick",
+      "type": "box",
+      "position": [
+        -4.598,
+        8.474,
+        4.602
+      ],
+      "size": [
+        1.5,
+        0.955,
+        0.92
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false,
+      "interaction": {
+        "action": "character-pose",
+        "cursor": "pointer",
+        "distance": 10,
+        "params": {
+          "pose": "sit",
+          "anchor": [
+            -4.6,
+            8.51,
+            4.625
+          ],
+          "yaw": 0,
+          "transition": 0.35
+        }
+      }
+    },
+    {
+      "id": "landscape-grass-west-0-0",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        -36.88531817,
+        -0.035,
+        -26.09570493
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-west-0-1",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        -36.88531817,
+        -0.035,
+        -9.69570493
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-west-0-2",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        -36.88531817,
+        -0.035,
+        6.70429507
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-west-0-3",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        -36.88531817,
+        -0.035,
+        23.10429507
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-west-0-4",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        -36.88531817,
+        -0.035,
+        39.50429507
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-west-1-0",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        -24.06031817,
+        -0.035,
+        -26.09570493
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-west-1-4",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        -24.06031817,
+        -0.035,
+        39.50429507
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-east-0-0",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        13.46468183,
+        -0.035,
+        -26.09570493
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-east-0-4",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        13.46468183,
+        -0.035,
+        39.50429507
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-east-1-0",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        26.28968183,
+        -0.035,
+        -26.09570493
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-east-1-1",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        26.28968183,
+        -0.035,
+        -9.69570493
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-east-1-2",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        26.28968183,
+        -0.035,
+        6.70429507
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-east-1-3",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        26.28968183,
+        -0.035,
+        23.10429507
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-east-1-4",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        26.28968183,
+        -0.035,
+        39.50429507
+      ],
+      "scale": [
+        0.133803904,
+        0.08,
+        0.168603763
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-north-0-0",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        -11.27660268,
+        -0.035,
+        -26.61826406
+      ],
+      "scale": [
+        0.128848204,
+        0.08,
+        0.162692351
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-north-1-0",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        1.07339732,
+        -0.035,
+        -26.61826406
+      ],
+      "scale": [
+        0.128848204,
+        0.08,
+        0.162692351
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-south-0-1",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        -11.27660268,
+        -0.035,
+        39.55673594
+      ],
+      "scale": [
+        0.128848204,
+        0.08,
+        0.162692351
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "landscape-grass-south-1-1",
+      "type": "model",
+      "asset": "realisticGrass",
+      "position": [
+        1.07339732,
+        -0.035,
+        39.55673594
+      ],
+      "scale": [
+        0.128848204,
+        0.08,
+        0.162692351
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": true
+    },
+    {
+      "id": "exterior-tree-east",
+      "type": "model",
+      "asset": "animeNatureTree01",
+      "position": [
+        14.6,
+        0.15565266,
+        1.8
+      ],
+      "rotation": [
+        0,
+        18,
+        0
+      ],
+      "collision": false
+    },
+    {
+      "id": "exterior-transmutation-circle",
+      "type": "geometry",
+      "geometry": "transmutation-circle",
+      "material": "transmutation-circle",
+      "position": [
+        -17,
+        -0.034,
+        1.8
+      ],
+      "rotation": [
+        -1.5707963267948966,
+        0,
+        0
+      ],
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "landscape-bonfire",
+      "type": "group",
+      "position": [
+        0.0,
+        -0.04,
+        -20.0
+      ],
+      "collision": false,
+      "children": [
+        {
+          "id": "bonfire-log-1",
+          "type": "box",
+          "size": [
+            1.8,
+            0.18,
+            0.18
+          ],
+          "position": [
+            0,
+            0.1,
+            0
+          ],
+          "rotation": [
+            0,
+            0.72,
+            0
+          ],
+          "material": "bonfire-log",
+          "collision": false
+        },
+        {
+          "id": "bonfire-log-2",
+          "type": "box",
+          "size": [
+            1.8,
+            0.18,
+            0.18
+          ],
+          "position": [
+            0,
+            0.1,
+            0
+          ],
+          "rotation": [
+            0,
+            -0.72,
+            0
+          ],
+          "material": "bonfire-log",
+          "collision": false
+        },
+        {
+          "id": "bonfire-log-3",
+          "type": "box",
+          "size": [
+            1.8,
+            0.18,
+            0.18
+          ],
+          "position": [
+            0,
+            0.28,
+            0
+          ],
+          "rotation": [
+            0,
+            2.2,
+            0
+          ],
+          "material": "bonfire-log",
+          "collision": false
+        },
+        {
+          "id": "bonfire-log-4",
+          "type": "box",
+          "size": [
+            1.8,
+            0.18,
+            0.18
+          ],
+          "position": [
+            0,
+            0.28,
+            0
+          ],
+          "rotation": [
+            0,
+            -2.2,
+            0
+          ],
+          "material": "bonfire-log",
+          "collision": false
+        },
+        {
+          "id": "bonfire-stone-1",
+          "type": "box",
+          "size": [
+            0.34,
+            0.18,
+            0.26
+          ],
+          "position": [
+            0.9,
+            0.09,
+            0.0
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "material": "bonfire-stone",
+          "collision": false
+        },
+        {
+          "id": "bonfire-stone-2",
+          "type": "box",
+          "size": [
+            0.34,
+            0.18,
+            0.26
+          ],
+          "position": [
+            0.45,
+            0.09,
+            0.7794
+          ],
+          "rotation": [
+            0,
+            1.2472,
+            0
+          ],
+          "material": "bonfire-stone",
+          "collision": false
+        },
+        {
+          "id": "bonfire-stone-3",
+          "type": "box",
+          "size": [
+            0.34,
+            0.18,
+            0.26
+          ],
+          "position": [
+            -0.45,
+            0.09,
+            0.7794
+          ],
+          "rotation": [
+            0,
+            2.2944,
+            0
+          ],
+          "material": "bonfire-stone",
+          "collision": false
+        },
+        {
+          "id": "bonfire-stone-4",
+          "type": "box",
+          "size": [
+            0.34,
+            0.18,
+            0.26
+          ],
+          "position": [
+            -0.9,
+            0.09,
+            0.0
+          ],
+          "rotation": [
+            0,
+            3.3416,
+            0
+          ],
+          "material": "bonfire-stone",
+          "collision": false
+        },
+        {
+          "id": "bonfire-stone-5",
+          "type": "box",
+          "size": [
+            0.34,
+            0.18,
+            0.26
+          ],
+          "position": [
+            -0.45,
+            0.09,
+            -0.7794
+          ],
+          "rotation": [
+            0,
+            4.3888,
+            0
+          ],
+          "material": "bonfire-stone",
+          "collision": false
+        },
+        {
+          "id": "bonfire-stone-6",
+          "type": "box",
+          "size": [
+            0.34,
+            0.18,
+            0.26
+          ],
+          "position": [
+            0.45,
+            0.09,
+            -0.7794
+          ],
+          "rotation": [
+            0,
+            5.436,
+            0
+          ],
+          "material": "bonfire-stone",
+          "collision": false
+        }
+      ]
+    },
+    {
+      "id": "landscape-bonfire-light",
+      "type": "light",
+      "lightType": "point",
+      "color": "#ffad65",
+      "intensity": 12,
+      "range": 11,
+      "castShadow": false,
+      "position": [
+        0,
+        1.0,
+        -20
+      ]
+    },
+    {
+      "id": "bonfire-vfx-flame",
+      "type": "group",
+      "position": [
+        0,
+        0.35,
+        -20
+      ],
+      "collision": false,
+      "components": [
+        {
+          "type": "anyo.vfx",
+          "effect": "sprite-particles",
+          "seed": 421,
+          "autoplay": true,
+          "loop": true,
+          "maxParticles": 64,
+          "emission": {
+            "rate": 48,
+            "burst": 16
+          },
+          "lifetime": {
+            "min": 0.42,
+            "max": 0.85
+          },
+          "spawnShape": {
+            "type": "sphere",
+            "radius": 0.23
+          },
+          "velocity": {
+            "min": [
+              -0.2,
+              0.68,
+              -0.2
+            ],
+            "max": [
+              0.2,
+              1.35,
+              0.2
+            ]
+          },
+          "acceleration": [
+            0,
+            0.45,
+            0
+          ],
+          "drag": 0.18,
+          "material": "bonfire-vfx-flame",
+          "opacity": {
+            "min": 0.95,
+            "max": 0.95
+          },
+          "rotation": {
+            "min": -0.22,
+            "max": 0.22
+          },
+          "importance": 0.95,
+          "space": "world",
+          "overLife": {
+            "size": {
+              "start": 0.86,
+              "end": 0.35
+            },
+            "opacity": {
+              "start": 0.95,
+              "end": 0
+            },
+            "color": {
+              "start": "#ffffff",
+              "end": "#ff8228"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bonfire-vfx-flame-tip",
+      "type": "group",
+      "position": [
+        0,
+        0.46,
+        -20
+      ],
+      "collision": false,
+      "components": [
+        {
+          "type": "anyo.vfx",
+          "effect": "sprite-particles",
+          "seed": 422,
+          "autoplay": true,
+          "loop": true,
+          "maxParticles": 48,
+          "emission": {
+            "rate": 32,
+            "burst": 10
+          },
+          "lifetime": {
+            "min": 0.45,
+            "max": 0.95
+          },
+          "spawnShape": {
+            "type": "sphere",
+            "radius": 0.17
+          },
+          "velocity": {
+            "min": [
+              -0.16,
+              0.95,
+              -0.16
+            ],
+            "max": [
+              0.16,
+              1.55,
+              0.16
+            ]
+          },
+          "acceleration": [
+            0,
+            0.32,
+            0
+          ],
+          "drag": 0.2,
+          "material": "bonfire-vfx-flame-tip",
+          "opacity": {
+            "min": 0.85,
+            "max": 0.85
+          },
+          "rotation": {
+            "min": -0.27,
+            "max": 0.27
+          },
+          "importance": 0.95,
+          "space": "world",
+          "overLife": {
+            "size": {
+              "start": 0.62,
+              "end": 0.18
+            },
+            "opacity": {
+              "start": 0.85,
+              "end": 0
+            },
+            "color": {
+              "start": "#fff1c6",
+              "end": "#ff531c"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bonfire-vfx-ember",
+      "type": "group",
+      "position": [
+        0,
+        0.58,
+        -20
+      ],
+      "collision": false,
+      "components": [
+        {
+          "type": "anyo.vfx",
+          "effect": "sprite-particles",
+          "seed": 423,
+          "autoplay": true,
+          "loop": true,
+          "maxParticles": 40,
+          "emission": {
+            "rate": 13,
+            "burst": 6
+          },
+          "lifetime": {
+            "min": 0.8,
+            "max": 2.1
+          },
+          "spawnShape": {
+            "type": "sphere",
+            "radius": 0.26
+          },
+          "velocity": {
+            "min": [
+              -0.34,
+              0.7,
+              -0.34
+            ],
+            "max": [
+              0.34,
+              1.7,
+              0.34
+            ]
+          },
+          "acceleration": [
+            0,
+            0.1,
+            0
+          ],
+          "drag": 0.12,
+          "material": "bonfire-vfx-ember",
+          "opacity": {
+            "min": 0.9,
+            "max": 0.9
+          },
+          "rotation": {
+            "min": -3.14,
+            "max": 3.14
+          },
+          "importance": 0.95,
+          "space": "world",
+          "overLife": {
+            "size": {
+              "start": 0.075,
+              "end": 0.018
+            },
+            "opacity": {
+              "start": 0.9,
+              "end": 0
+            },
+            "color": {
+              "start": "#ffdc82",
+              "end": "#fc4015"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bonfire-vfx-smoke",
+      "type": "group",
+      "position": [
+        0,
+        1.04,
+        -20
+      ],
+      "collision": false,
+      "components": [
+        {
+          "type": "anyo.vfx",
+          "effect": "sprite-particles",
+          "seed": 424,
+          "autoplay": true,
+          "loop": true,
+          "maxParticles": 36,
+          "emission": {
+            "rate": 9,
+            "burst": 3
+          },
+          "lifetime": {
+            "min": 1.7,
+            "max": 3.4
+          },
+          "spawnShape": {
+            "type": "sphere",
+            "radius": 0.15
+          },
+          "velocity": {
+            "min": [
+              -0.08,
+              0.42,
+              -0.12
+            ],
+            "max": [
+              0.24,
+              0.78,
+              0.12
+            ]
+          },
+          "acceleration": [
+            0.12,
+            0.12,
+            0.02
+          ],
+          "drag": 0.22,
+          "material": "bonfire-vfx-smoke",
+          "opacity": {
+            "min": 0.18,
+            "max": 0.18
+          },
+          "rotation": {
+            "min": -0.8,
+            "max": 0.8
+          },
+          "importance": 0.6,
+          "space": "world",
+          "overLife": {
+            "size": {
+              "start": 0.52,
+              "end": 1.35
+            },
+            "opacity": {
+              "start": 0.18,
+              "end": 0
+            },
+            "color": {
+              "start": "#bcb4ad",
+              "end": "#8a8680"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "blcklab-sign",
+      "type": "web-surface",
+      "position": [
+        0,
+        5.95,
+        6.825
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        6.8,
+        2.55
+      ],
+      "webSurface": {
+        "source": {
+          "type": "app",
+          "app": "blcklab-sign-display"
+        },
+        "target": {
+          "type": "plane",
+          "size": [
+            6.8,
+            2.55
+          ]
+        },
+        "presentation": {
+          "type": "texture",
+          "resolution": [
+            1536,
+            576
+          ],
+          "fit": "contain",
+          "side": "double",
+          "transparent": true,
+          "opacity": 1,
+          "emissive": {
+            "color": "#ffffff",
+            "intensity": 1,
+            "useTexture": true
+          }
+        },
+        "interaction": {
+          "pointer": false,
+          "keyboard": false,
+          "scroll": false
+        },
+        "fallback": {
+          "type": "snapshot",
+          "image": "./assets/images/blcklab-sign.png"
+        },
+        "framePolicy": {
+          "mode": "fixed-rate",
+          "maxFps": 24
+        }
+      }
+    },
+    {
+      "id": "blcklab-sign-exterior-editor",
+      "type": "web-surface",
+      "position": [
+        0,
+        5.95,
+        6.845
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        6.8,
+        2.55
+      ],
+      "webSurface": {
+        "source": {
+          "type": "app",
+          "app": "blcklab-sign"
+        },
+        "target": {
+          "type": "plane",
+          "size": [
+            6.8,
+            2.55
+          ]
+        },
+        "presentation": {
+          "type": "texture",
+          "resolution": [
+            1536,
+            576
+          ],
+          "fit": "contain",
+          "side": "front",
+          "transparent": true,
+          "opacity": 1,
+          "emissive": {
+            "color": "#ffffff",
+            "intensity": 1,
+            "useTexture": true
+          }
+        },
+        "interaction": {
+          "pointer": true,
+          "keyboard": true,
+          "scroll": false
+        },
+        "fallback": {
+          "type": "snapshot",
+          "image": "./assets/images/blcklab-editor-transparent.png"
+        },
+        "framePolicy": {
+          "mode": "fixed-rate",
+          "maxFps": 24
+        }
+      }
+    },
+    {
+      "id": "blcklab-sign-interior-editor",
+      "type": "web-surface",
+      "position": [
+        0,
+        5.95,
+        6.635
+      ],
+      "rotation": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "size": [
+        6.8,
+        2.55
+      ],
+      "webSurface": {
+        "source": {
+          "type": "app",
+          "app": "blcklab-sign"
+        },
+        "target": {
+          "type": "plane",
+          "size": [
+            6.8,
+            2.55
+          ]
+        },
+        "presentation": {
+          "type": "texture",
+          "resolution": [
+            1536,
+            576
+          ],
+          "fit": "contain",
+          "side": "front",
+          "transparent": true,
+          "opacity": 1,
+          "emissive": {
+            "color": "#ffffff",
+            "intensity": 1,
+            "useTexture": true
+          }
+        },
+        "interaction": {
+          "pointer": true,
+          "keyboard": true,
+          "scroll": false
+        },
+        "fallback": {
+          "type": "snapshot",
+          "image": "./assets/images/blcklab-editor-transparent.png"
+        },
+        "framePolicy": {
+          "mode": "fixed-rate",
+          "maxFps": 24
+        }
+      }
+    },
+    {
+      "id": "bonfire-chair-west",
+      "type": "model",
+      "asset": "ringChairDarkBlue",
+      "position": [
+        -2.75,
+        -0.04,
+        -20.0
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "scale": [
+        0.62,
+        0.62,
+        0.62
+      ],
+      "collision": false
+    },
+    {
+      "id": "bonfire-chair-west-collision",
+      "type": "box",
+      "position": [
+        -2.75,
+        0.43,
+        -20.0
+      ],
+      "size": [
+        0.86,
+        0.86,
+        0.82
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": true,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "bonfire-chair-west-pick",
+      "type": "box",
+      "position": [
+        -2.75,
+        0.43,
+        -20.0
+      ],
+      "size": [
+        0.92,
+        0.9,
+        0.88
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false,
+      "interaction": {
+        "action": "character-pose",
+        "cursor": "pointer",
+        "distance": 10,
+        "params": {
+          "pose": "sit",
+          "anchor": [
+            -2.74,
+            0.47,
+            -20.0
+          ],
+          "yaw": 90,
+          "transition": 0.35
+        }
+      }
+    },
+    {
+      "id": "bonfire-chair-east",
+      "type": "model",
+      "asset": "ringChairDarkBlue",
+      "position": [
+        2.75,
+        -0.04,
+        -20.0
+      ],
+      "rotation": [
+        0,
+        -1.5707963267948966,
+        0
+      ],
+      "scale": [
+        0.62,
+        0.62,
+        0.62
+      ],
+      "collision": false
+    },
+    {
+      "id": "bonfire-chair-east-collision",
+      "type": "box",
+      "position": [
+        2.75,
+        0.43,
+        -20.0
+      ],
+      "size": [
+        0.86,
+        0.86,
+        0.82
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": true,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "bonfire-chair-east-pick",
+      "type": "box",
+      "position": [
+        2.75,
+        0.43,
+        -20.0
+      ],
+      "size": [
+        0.92,
+        0.9,
+        0.88
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false,
+      "interaction": {
+        "action": "character-pose",
+        "cursor": "pointer",
+        "distance": 10,
+        "params": {
+          "pose": "sit",
+          "anchor": [
+            2.74,
+            0.47,
+            -20.0
+          ],
+          "yaw": -90,
+          "transition": 0.35
+        }
+      }
+    },
+    {
+      "id": "bonfire-chair-south",
+      "type": "model",
+      "asset": "ringChairDarkBlue",
+      "position": [
+        0.0,
+        -0.04,
+        -17.15
+      ],
+      "rotation": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "scale": [
+        0.62,
+        0.62,
+        0.62
+      ],
+      "collision": false
+    },
+    {
+      "id": "bonfire-chair-south-collision",
+      "type": "box",
+      "position": [
+        0.0,
+        0.43,
+        -17.15
+      ],
+      "size": [
+        0.86,
+        0.86,
+        0.82
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": true,
+      "castShadow": false,
+      "receiveShadow": false
+    },
+    {
+      "id": "bonfire-chair-south-pick",
+      "type": "box",
+      "position": [
+        0.0,
+        0.43,
+        -17.15
+      ],
+      "size": [
+        0.92,
+        0.9,
+        0.88
+      ],
+      "material": "observatory-pick-proxy",
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false,
+      "interaction": {
+        "action": "character-pose",
+        "cursor": "pointer",
+        "distance": 10,
+        "params": {
+          "pose": "sit",
+          "anchor": [
+            0.0,
+            0.47,
+            -17.18
+          ],
+          "yaw": 0,
+          "transition": 0.35
+        }
+      }
+    },
+    {
+      "id": "garden-lamp-east-north",
+      "type": "model",
+      "asset": "gardenLamp",
+      "position": [
+        25.0,
+        -0.03375,
+        -8.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "id": "garden-lamp-east-north-light",
+      "type": "light",
+      "lightType": "point",
+      "color": "#ffdaa5",
+      "intensity": 7,
+      "range": 10,
+      "castShadow": false,
+      "position": [
+        25.03625,
+        1.35,
+        -8.53625
+      ]
+    },
+    {
+      "id": "garden-lamp-east-south",
+      "type": "model",
+      "asset": "gardenLamp",
+      "position": [
+        25.0,
+        -0.03375,
+        7.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "id": "garden-lamp-east-south-light",
+      "type": "light",
+      "lightType": "point",
+      "color": "#ffdaa5",
+      "intensity": 7,
+      "range": 10,
+      "castShadow": false,
+      "position": [
+        25.03625,
+        1.35,
+        7.46375
+      ]
+    },
+    {
+      "id": "garden-lamp-west-north",
+      "type": "model",
+      "asset": "gardenLamp",
+      "position": [
+        -25.0,
+        -0.03375,
+        -8.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "id": "garden-lamp-west-north-light",
+      "type": "light",
+      "lightType": "point",
+      "color": "#ffdaa5",
+      "intensity": 7,
+      "range": 10,
+      "castShadow": false,
+      "position": [
+        -24.96375,
+        1.35,
+        -8.53625
+      ]
+    },
+    {
+      "id": "garden-lamp-west-south",
+      "type": "model",
+      "asset": "gardenLamp",
+      "position": [
+        -25.0,
+        -0.03375,
+        7.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "id": "garden-lamp-west-south-light",
+      "type": "light",
+      "lightType": "point",
+      "color": "#ffdaa5",
+      "intensity": 7,
+      "range": 10,
+      "castShadow": false,
+      "position": [
+        -24.96375,
+        1.35,
+        7.46375
+      ]
+    },
+    {
+      "id": "garden-lamp-front-west",
+      "type": "model",
+      "asset": "gardenLamp",
+      "position": [
+        -12.0,
+        -0.03375,
+        25.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "id": "garden-lamp-front-west-light",
+      "type": "light",
+      "lightType": "point",
+      "color": "#ffdaa5",
+      "intensity": 7,
+      "range": 10,
+      "castShadow": false,
+      "position": [
+        -11.96375,
+        1.35,
+        25.46375
+      ]
+    },
+    {
+      "id": "garden-lamp-front-east",
+      "type": "model",
+      "asset": "gardenLamp",
+      "position": [
+        12.0,
+        -0.03375,
+        25.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "collision": false,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "id": "garden-lamp-front-east-light",
+      "type": "light",
+      "lightType": "point",
+      "color": "#ffdaa5",
+      "intensity": 7,
+      "range": 10,
+      "castShadow": false,
+      "position": [
+        12.03625,
+        1.35,
+        25.46375
+      ]
+    },
+    {
+      "id": "tsukuyomi-planet",
+      "type": "geometry",
+      "position": [
+        0,
+        -74,
+        0
+      ],
+      "scale": [
+        0.0001,
+        0.0001,
+        0.0001
+      ],
+      "material": "tsukuyomi-planet",
+      "collision": false,
+      "castShadow": false,
+      "receiveShadow": false,
+      "geometry": "tsukuyomi-sphere"
+    }
+  ],
+  "data": {
+    "astronomy": {
+      "enabled": true,
+      "observer": {
+        "latitudeDegrees": 14.4297,
+        "longitudeDegrees": 120.9367,
+        "elevationMeters": 0
+      },
+      "time": {
+        "mode": "system"
+      },
+      "accuracy": "visual",
+      "visuals": {
+        "updateSkyPalette": true,
+        "updateSunLight": true,
+        "updateAmbientLight": true,
+        "updateProceduralStars": false,
+        "renderMoonProxy": false
+      },
+      "runtime": {
+        "enabled": true,
+        "updateHz": 1,
+        "sun": {
+          "distance": 70,
+          "hideBelowAltitudeDegrees": -1.5,
+          "entityId": "observatory-sun"
+        },
+        "moon": {
+          "entityId": "observatory-moon",
+          "distance": 68,
+          "hideBelowAltitudeDegrees": -1.5,
+          "phaseLightEntityId": "observatory-moon-phase-light",
+          "phaseLightDistance": 4.5
+        },
+        "duskLights": [
+          {
+            "lightEntityId": "garden-lamp-east-north-light",
+            "modelEntityId": "garden-lamp-east-north"
+          },
+          {
+            "lightEntityId": "garden-lamp-east-south-light",
+            "modelEntityId": "garden-lamp-east-south"
+          },
+          {
+            "lightEntityId": "garden-lamp-west-north-light",
+            "modelEntityId": "garden-lamp-west-north"
+          },
+          {
+            "lightEntityId": "garden-lamp-west-south-light",
+            "modelEntityId": "garden-lamp-west-south"
+          },
+          {
+            "lightEntityId": "garden-lamp-front-west-light",
+            "modelEntityId": "garden-lamp-front-west"
+          },
+          {
+            "lightEntityId": "garden-lamp-front-east-light",
+            "modelEntityId": "garden-lamp-front-east"
+          },
+          {
+            "lightEntityId": "rooftop-street-light-front-west-light",
+            "modelEntityId": "rooftop-street-light-front-west"
+          },
+          {
+            "lightEntityId": "rooftop-street-light-back-east-light",
+            "modelEntityId": "rooftop-street-light-back-east"
+          }
+        ],
+        "celestialBodies": [
+          {
+            "entityId": "tsukuyomi-planet",
+            "orbit": {
+              "type": "lunar-offset",
+              "offsetDays": -29
+            },
+            "distance": 74,
+            "hideBelowAltitudeDegrees": -1.5,
+            "baseScale": 1,
+            "faceObserver": true
+          }
+        ]
+      },
+      "ui": {
+        "popupApp": "observatory",
+        "timeSlider": {
+          "enabled": true,
+          "stepMinutes": 1,
+          "previewHz": 4,
+          "transitionMs": 0
+        },
+        "dateSelector": {
+          "enabled": true
+        },
+        "observer": {
+          "enabled": true,
+          "deviceLocation": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-content",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node scripts/test-root-content.mjs && node scripts/test-pages-path.mjs && node --test scripts/test-glass-input.mjs && node scripts/test-observatory.mjs && node --test scripts/test-blcklab-sign.mjs scripts/test-profile-popups.mjs && node scripts/test-music.mjs"
+  }
+}
