@@ -20,7 +20,7 @@
       "format": "vrma",
       "secondaryNodes": "portable",
       "loop": "once",
-      "speed": 1
+      "speed": 1.5
     }
   },
   "actions": {
