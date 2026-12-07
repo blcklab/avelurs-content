@@ -1,0 +1,52 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare static content
+        run: |
+          mkdir -p "$RUNNER_TEMP/site"
+          git archive HEAD -- index.html manifest.json about.md \
+            anyo.project.json world.anyo.json README.md \
+            assets projects web-surface docs \
+            | tar -x -C "$RUNNER_TEMP/site"
+          if find "$RUNNER_TEMP/site" -type l -print -quit | grep -q .; then
+            echo "Symbolic links are not allowed in the published site."
+            exit 1
+          fi
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
