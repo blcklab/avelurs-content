@@ -151,7 +151,7 @@
         }
       ],
       "video": {
-        "src": "projects/sekai64/demo.mp4",
+        "src": "projects/studio/3667a59788358bdf6d5394e7e364209939a6200e400c1bd9cbc356cf9725afbc.mp4",
         "poster": "projects/sekai64/cover.webp",
         "cover": true,
         "fit": "contain"
@@ -159,7 +159,7 @@
     },
     {
       "symbol": "Pa",
-      "name": "Panulats",
+      "name": "Panulat",
       "packageName": "@blcklab/panulat",
       "category": "PHP framework",
       "description": "Panulat is a modular, lightweight PHP framework for building clean REST APIs and API-first applications. It was created to keep API development as simple and focused as possible.",

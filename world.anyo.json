@@ -9124,7 +9124,7 @@
             "entityId": "tsukuyomi-planet",
             "orbit": {
               "type": "lunar-offset",
-              "offsetDays": -29
+              "offsetDays": -16
             },
             "distance": 74,
             "hideBelowAltitudeDegrees": -1.5,
