@@ -7,19 +7,17 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: github-pages
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: read
 
     steps:
       - name: Checkout
@@ -31,22 +29,51 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Prepare static content
+        shell: bash
         run: |
+          set -euo pipefail
           mkdir -p "$RUNNER_TEMP/site"
+
           git archive HEAD -- index.html manifest.json about.md \
             anyo.project.json world.anyo.json README.md \
             assets projects web-surface docs \
             | tar -x -C "$RUNNER_TEMP/site"
-          if find "$RUNNER_TEMP/site" -type l -print -quit | grep -q .; then
-            echo "Symbolic links are not allowed in the published site."
+
+          if [[ -n "$(find "$RUNNER_TEMP/site" -type l -print -quit)" ]]; then
+            echo "Symbolic links are not allowed."
             exit 1
           fi
+
+          test -s "$RUNNER_TEMP/site/index.html"
+          test -s "$RUNNER_TEMP/site/manifest.json"
+          test -s "$RUNNER_TEMP/site/anyo.project.json"
+          test -s "$RUNNER_TEMP/site/world.anyo.json"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
+          name: github-pages
           path: ${{ runner.temp }}/site
+          retention-days: 3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Allow artifact metadata to propagate
+        run: sleep 30
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages
