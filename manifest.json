@@ -13,12 +13,13 @@
     "roles": [
       "Computer Scientist",
       "Software Engineer",
-      "the Founder of BLCK LAB",
-      "Full Stack Independent Developer"
+      "Full Stack Developer",
+      "the Founder of BLCKLAB",
+      "Indie Developer"
     ],
     "stories": [
       "I’m a computer scientist and software engineer working across the stack, with a particular interest in the underlying systems, architecture, and algorithms that make software work.",
-      "I build software, developer tools, and graphics projects. I enjoy exploring how things work beneath the surface and turning complex ideas into simple, well-crafted solutions.",
+      "I build software, developer tools, and graphics systems. I enjoy exploring how things work beneath the surface and turning complex ideas into simple, well-crafted solutions.",
       "I’m a technology philosopher, driven by curiosity, fueled by science, and fascinated by the endless possibilities of software. Ten billion percent!",
       "A scientist at heart. An engineer by choice. An inventor by nature.",
       "A self-proclaimed technology philosopher, experimenting with the boundaries of software and reality.",
@@ -44,7 +45,7 @@
       }
     },
     "avatar": {
-      "model": "assets/avatars/avelurs.vrm",
+      "model": "projects/studio/c995a49f6613e7642c5ac61c49b3e4198effaf528066a924f3c652b575b62af8.vrm",
       "framing": {
         "preset": "portrait",
         "coverage": 0.74,
