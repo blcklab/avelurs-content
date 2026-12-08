@@ -4599,6 +4599,7 @@
       "id": "workspace-divergence-meter",
       "type": "model",
       "asset": "divergenceMeterSteinsGate",
+      "loading": "lazy",
       "position": [
         -3.83,
         0.823,
@@ -6817,6 +6818,7 @@
       "id": "second-floor-zangetsu",
       "type": "model",
       "asset": "tensaZangetsu",
+      "loading": "lazy",
       "position": [
         -4.704,
         5.886,
@@ -6892,6 +6894,7 @@
       "id": "rooftop-coffee-machine",
       "type": "model",
       "asset": "rooftopCoffeeMachine",
+      "loading": "lazy",
       "position": [
         5.1,
         8.848,
@@ -7534,6 +7537,7 @@
       "id": "landscape-grass-west-0-0",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         -36.88531817,
         -0.035,
@@ -7552,6 +7556,7 @@
       "id": "landscape-grass-west-0-1",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         -36.88531817,
         -0.035,
@@ -7570,6 +7575,7 @@
       "id": "landscape-grass-west-0-2",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         -36.88531817,
         -0.035,
@@ -7588,6 +7594,7 @@
       "id": "landscape-grass-west-0-3",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         -36.88531817,
         -0.035,
@@ -7606,6 +7613,7 @@
       "id": "landscape-grass-west-0-4",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         -36.88531817,
         -0.035,
@@ -7624,6 +7632,7 @@
       "id": "landscape-grass-west-1-0",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         -24.06031817,
         -0.035,
@@ -7642,6 +7651,7 @@
       "id": "landscape-grass-west-1-4",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         -24.06031817,
         -0.035,
@@ -7660,6 +7670,7 @@
       "id": "landscape-grass-east-0-0",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         13.46468183,
         -0.035,
@@ -7678,6 +7689,7 @@
       "id": "landscape-grass-east-0-4",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         13.46468183,
         -0.035,
@@ -7696,6 +7708,7 @@
       "id": "landscape-grass-east-1-0",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         26.28968183,
         -0.035,
@@ -7714,6 +7727,7 @@
       "id": "landscape-grass-east-1-1",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         26.28968183,
         -0.035,
@@ -7732,6 +7746,7 @@
       "id": "landscape-grass-east-1-2",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         26.28968183,
         -0.035,
@@ -7750,6 +7765,7 @@
       "id": "landscape-grass-east-1-3",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         26.28968183,
         -0.035,
@@ -7768,6 +7784,7 @@
       "id": "landscape-grass-east-1-4",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         26.28968183,
         -0.035,
@@ -7786,6 +7803,7 @@
       "id": "landscape-grass-north-0-0",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         -11.27660268,
         -0.035,
@@ -7804,6 +7822,7 @@
       "id": "landscape-grass-north-1-0",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         1.07339732,
         -0.035,
@@ -7822,6 +7841,7 @@
       "id": "landscape-grass-south-0-1",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         -11.27660268,
         -0.035,
@@ -7840,6 +7860,7 @@
       "id": "landscape-grass-south-1-1",
       "type": "model",
       "asset": "realisticGrass",
+      "loading": "lazy",
       "position": [
         1.07339732,
         -0.035,
@@ -7858,6 +7879,7 @@
       "id": "exterior-tree-east",
       "type": "model",
       "asset": "animeNatureTree01",
+      "loading": "lazy",
       "position": [
         14.6,
         0.15565266,
@@ -9052,6 +9074,26 @@
     }
   ],
   "data": {
+    "decorationDistance": {
+      "landscape-grass-west-0-0": 32,
+      "landscape-grass-west-0-1": 32,
+      "landscape-grass-west-0-2": 32,
+      "landscape-grass-west-0-3": 32,
+      "landscape-grass-west-0-4": 32,
+      "landscape-grass-west-1-0": 32,
+      "landscape-grass-west-1-4": 32,
+      "landscape-grass-east-0-0": 32,
+      "landscape-grass-east-0-4": 32,
+      "landscape-grass-east-1-0": 32,
+      "landscape-grass-east-1-1": 32,
+      "landscape-grass-east-1-2": 32,
+      "landscape-grass-east-1-3": 32,
+      "landscape-grass-east-1-4": 32,
+      "landscape-grass-north-0-0": 32,
+      "landscape-grass-north-1-0": 32,
+      "landscape-grass-south-0-1": 32,
+      "landscape-grass-south-1-1": 32
+    },
     "astronomy": {
       "enabled": true,
       "observer": {
