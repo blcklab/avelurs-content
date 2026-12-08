@@ -158,6 +158,191 @@
       }
     },
     {
+      "symbol": "Wl",
+      "name": "Anyo World Loader",
+      "packageName": "anyo-world-loader",
+      "category": "World showcase",
+      "description": "A web experience for loading and exploring interactive 3D worlds built with Anyo.",
+      "tags": [
+        "Anyo",
+        "3D worlds",
+        "Web"
+      ],
+      "family": "Worlds",
+      "accent": "44 171 222",
+      "siteUrl": "https://anyo-world-loader.vercel.app/",
+      "artwork": "projects/artwork/anyo-world-loader.webp",
+      "screenshots": [
+        {
+          "src": "projects/anyo-world-loader/cover.webp",
+          "alt": "Aeternum Museum in Anyo World Loader (video frame)",
+          "caption": "Aeternum Museum in Anyo World Loader (video frame)"
+        }
+      ],
+      "video": {
+        "src": "projects/anyo-world-loader/demo.mp4",
+        "poster": "projects/anyo-world-loader/cover.webp",
+        "cover": true,
+        "fit": "contain"
+      }
+    },
+    {
+      "symbol": "Pr",
+      "name": "Principia",
+      "packageName": "principia",
+      "category": "Documentation website",
+      "description": "A mad scientist’s love letter to software. The official BLCK LAB documentation site, bringing project documentation and interactive playgrounds together.",
+      "tags": [
+        "Documentation",
+        "Playground",
+        "BLCK LAB"
+      ],
+      "family": "Developer tools",
+      "accent": "157 157 170",
+      "sourceUrl": "https://github.com/blcklab/create-principia",
+      "siteUrl": "https://principia.blcklab.vercel.app/",
+      "artwork": "projects/artwork/principia.webp",
+      "screenshots": [
+        {
+          "src": "projects/principia/cover.webp",
+          "alt": "Principia documentation homepage",
+          "caption": "Principia documentation homepage"
+        }
+      ]
+    },
+    {
+      "symbol": "Ne",
+      "name": "Neirox",
+      "packageName": "@blcklab/neirox",
+      "category": "Music player",
+      "description": "A small, framework-agnostic music player for the web.",
+      "tags": [
+        "Audio",
+        "Music",
+        "Web"
+      ],
+      "family": "Interface",
+      "accent": "183 141 226",
+      "sourceUrl": "https://github.com/blcklab/neirox",
+      "artwork": "projects/artwork/neirox.webp",
+      "screenshots": []
+    },
+    {
+      "symbol": "He",
+      "name": "Helios",
+      "packageName": "@blcklab/helios",
+      "category": "Solar modeling",
+      "description": "A lightweight JavaScript library for deterministic solar modeling in real-time graphics and simulation. Helios calculates precise sun positions, solar events, and derived lighting conditions from geographic coordinates and time. Built as a zero-dependency computation layer for Three.js, Babylon.js, WebGL, and modern edge runtimes. Pure, stateless, and framework-agnostic.",
+      "tags": [
+        "Solar data",
+        "Simulation",
+        "JavaScript"
+      ],
+      "family": "Astronomy",
+      "accent": "231 173 28",
+      "sourceUrl": "https://github.com/blcklab/helios",
+      "artwork": "projects/artwork/helios.webp",
+      "screenshots": [
+        {
+          "src": "projects/helios/cover.webp",
+          "alt": "Sun position in the Celestial showcase",
+          "caption": "Sun position in the Celestial showcase"
+        }
+      ],
+      "video": {
+        "src": "projects/helios/demo.mp4",
+        "poster": "projects/helios/cover.webp",
+        "cover": false,
+        "fit": "contain"
+      }
+    },
+    {
+      "symbol": "Lu",
+      "name": "Luna",
+      "packageName": "@blcklab/luna",
+      "category": "Lunar calculations",
+      "description": "A JavaScript/TypeScript library for lunar calculations. @blcklab/luna provides moon position, direction vectors, phase, illumination, rise/set times, and tide estimates based on observer coordinates and time.",
+      "tags": [
+        "Astronomy",
+        "Moon data",
+        "TypeScript"
+      ],
+      "family": "Astronomy",
+      "accent": "182 172 222",
+      "sourceUrl": "https://github.com/blcklab/luna",
+      "artwork": "projects/artwork/luna.webp",
+      "screenshots": [
+        {
+          "src": "projects/luna/cover.webp",
+          "alt": "Moon position in the Celestial showcase",
+          "caption": "Moon position in the Celestial showcase"
+        }
+      ],
+      "video": {
+        "src": "projects/luna/demo.mp4",
+        "poster": "projects/luna/cover.webp",
+        "cover": false,
+        "fit": "contain"
+      }
+    },
+    {
+      "symbol": "Sx",
+      "name": "SiriusX",
+      "packageName": "@blcklab/siriusx",
+      "category": "Astronomy platform",
+      "description": "A zero-runtime-dependency TypeScript astronomy platform for real star catalogs, observer-based astrometry, observation planning, Solar System ephemerides, and optional renderers.",
+      "tags": [
+        "Astronomy",
+        "Astrometry",
+        "TypeScript"
+      ],
+      "family": "Astronomy",
+      "accent": "161 175 211",
+      "sourceUrl": "https://github.com/blcklab/siriusx",
+      "artwork": "projects/artwork/siriusx.webp",
+      "screenshots": [
+        {
+          "src": "projects/siriusx/cover.webp",
+          "alt": "SiriusX stars and constellations in Celestial",
+          "caption": "SiriusX stars and constellations in Celestial"
+        }
+      ],
+      "video": {
+        "src": "projects/siriusx/demo.mp4",
+        "poster": "projects/siriusx/cover.webp",
+        "cover": true,
+        "fit": "contain"
+      }
+    },
+    {
+      "symbol": "So",
+      "name": "Solis",
+      "packageName": "@blcklab/solis",
+      "category": "Lighting library",
+      "description": "Solis is a small, framework-agnostic lighting library for JavaScript and TypeScript.",
+      "tags": [
+        "Lighting",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "family": "Graphics",
+      "accent": "224 180 53",
+      "sourceUrl": "https://github.com/blcklab/solis",
+      "artwork": "projects/artwork/solis.webp",
+      "screenshots": [
+        {
+          "src": "projects/solis/cover.webp",
+          "alt": "Solis environmental lighting showcase",
+          "caption": "Solis environmental lighting showcase"
+        },
+        {
+          "src": "projects/solis/feature-01.webp",
+          "alt": "Solis phase configuration",
+          "caption": "Solis phase configuration"
+        }
+      ]
+    },
+    {
       "symbol": "Pa",
       "name": "Panulat",
       "packageName": "@blcklab/panulat",
@@ -255,35 +440,6 @@
       ]
     },
     {
-      "symbol": "He",
-      "name": "Helios",
-      "packageName": "@blcklab/helios",
-      "category": "Solar modeling",
-      "description": "A lightweight JavaScript library for deterministic solar modeling in real-time graphics and simulation. Helios calculates precise sun positions, solar events, and derived lighting conditions from geographic coordinates and time. Built as a zero-dependency computation layer for Three.js, Babylon.js, WebGL, and modern edge runtimes. Pure, stateless, and framework-agnostic.",
-      "tags": [
-        "Solar data",
-        "Simulation",
-        "JavaScript"
-      ],
-      "family": "Astronomy",
-      "accent": "231 173 28",
-      "sourceUrl": "https://github.com/blcklab/helios",
-      "artwork": "projects/artwork/helios.webp",
-      "screenshots": [
-        {
-          "src": "projects/helios/cover.webp",
-          "alt": "Sun position in the Celestial showcase",
-          "caption": "Sun position in the Celestial showcase"
-        }
-      ],
-      "video": {
-        "src": "projects/helios/demo.mp4",
-        "poster": "projects/helios/cover.webp",
-        "cover": false,
-        "fit": "contain"
-      }
-    },
-    {
       "symbol": "Po",
       "name": "Porma",
       "packageName": "@blcklab/porma",
@@ -299,35 +455,6 @@
       "sourceUrl": "https://github.com/blcklab/porma",
       "artwork": "projects/artwork/porma.webp",
       "screenshots": []
-    },
-    {
-      "symbol": "Sx",
-      "name": "SiriusX",
-      "packageName": "@blcklab/siriusx",
-      "category": "Astronomy platform",
-      "description": "A zero-runtime-dependency TypeScript astronomy platform for real star catalogs, observer-based astrometry, observation planning, Solar System ephemerides, and optional renderers.",
-      "tags": [
-        "Astronomy",
-        "Astrometry",
-        "TypeScript"
-      ],
-      "family": "Astronomy",
-      "accent": "161 175 211",
-      "sourceUrl": "https://github.com/blcklab/siriusx",
-      "artwork": "projects/artwork/siriusx.webp",
-      "screenshots": [
-        {
-          "src": "projects/siriusx/cover.webp",
-          "alt": "SiriusX stars and constellations in Celestial",
-          "caption": "SiriusX stars and constellations in Celestial"
-        }
-      ],
-      "video": {
-        "src": "projects/siriusx/demo.mp4",
-        "poster": "projects/siriusx/cover.webp",
-        "cover": true,
-        "fit": "contain"
-      }
     },
     {
       "symbol": "Px",
@@ -459,34 +586,6 @@
       ]
     },
     {
-      "symbol": "So",
-      "name": "Solis",
-      "packageName": "@blcklab/solis",
-      "category": "Lighting library",
-      "description": "Solis is a small, framework-agnostic lighting library for JavaScript and TypeScript.",
-      "tags": [
-        "Lighting",
-        "JavaScript",
-        "TypeScript"
-      ],
-      "family": "Graphics",
-      "accent": "224 180 53",
-      "sourceUrl": "https://github.com/blcklab/solis",
-      "artwork": "projects/artwork/solis.webp",
-      "screenshots": [
-        {
-          "src": "projects/solis/cover.webp",
-          "alt": "Solis environmental lighting showcase",
-          "caption": "Solis environmental lighting showcase"
-        },
-        {
-          "src": "projects/solis/feature-01.webp",
-          "alt": "Solis phase configuration",
-          "caption": "Solis phase configuration"
-        }
-      ]
-    },
-    {
       "symbol": "Te",
       "name": "Tessiox",
       "packageName": "@blcklab/tessiox",
@@ -531,7 +630,7 @@
       "name": "Grapheox",
       "packageName": "@blcklab/grapheox",
       "category": "Charting library",
-      "description": "Data, beautifully understood. Grapheox is a TypeScript charting library for dashboards, scientific plots, financial data, and interactive visualizations. Start with one chart, layer multiple series, or explore live data. It works in vanilla JavaScript or TypeScript: no React or Vue required.",
+      "description": "Data, beautifully understood. Grapheox is a TypeScript charting library for dashboards, scientific plots, financial data, and interactive visualizations. Start with one chart, layer multiple series, or explore live data. It works in vanilla JavaScript or TypeScript.",
       "tags": [
         "Charts",
         "Visualization",
@@ -578,23 +677,6 @@
       ]
     },
     {
-      "symbol": "Ne",
-      "name": "Neirox",
-      "packageName": "@blcklab/neirox",
-      "category": "Music player",
-      "description": "A small, framework-agnostic music player for the web.",
-      "tags": [
-        "Audio",
-        "Music",
-        "Web"
-      ],
-      "family": "Interface",
-      "accent": "183 141 226",
-      "sourceUrl": "https://github.com/blcklab/neirox",
-      "artwork": "projects/artwork/neirox.webp",
-      "screenshots": []
-    },
-    {
       "symbol": "Na",
       "name": "Naviox",
       "packageName": "@blcklab/naviox",
@@ -616,35 +698,6 @@
           "caption": "Naviox command palette"
         }
       ]
-    },
-    {
-      "symbol": "Lu",
-      "name": "Luna",
-      "packageName": "@blcklab/luna",
-      "category": "Lunar calculations",
-      "description": "A JavaScript/TypeScript library for lunar calculations. @blcklab/luna provides moon position, direction vectors, phase, illumination, rise/set times, and tide estimates based on observer coordinates and time.",
-      "tags": [
-        "Astronomy",
-        "Moon data",
-        "TypeScript"
-      ],
-      "family": "Astronomy",
-      "accent": "182 172 222",
-      "sourceUrl": "https://github.com/blcklab/luna",
-      "artwork": "projects/artwork/luna.webp",
-      "screenshots": [
-        {
-          "src": "projects/luna/cover.webp",
-          "alt": "Moon position in the Celestial showcase",
-          "caption": "Moon position in the Celestial showcase"
-        }
-      ],
-      "video": {
-        "src": "projects/luna/demo.mp4",
-        "poster": "projects/luna/cover.webp",
-        "cover": false,
-        "fit": "contain"
-      }
     },
     {
       "symbol": "Ce",
@@ -680,59 +733,6 @@
       "video": {
         "src": "projects/helios/demo.mp4",
         "poster": "projects/helios/cover.webp",
-        "cover": true,
-        "fit": "contain"
-      }
-    },
-    {
-      "symbol": "Pr",
-      "name": "Principia",
-      "packageName": "principia",
-      "category": "Documentation website",
-      "description": "A mad scientist’s love letter to software. The official BLCK LAB documentation site, bringing project documentation and interactive playgrounds together.",
-      "tags": [
-        "Documentation",
-        "Playground",
-        "BLCK LAB"
-      ],
-      "family": "Developer tools",
-      "accent": "157 157 170",
-      "sourceUrl": "https://github.com/blcklab/create-principia",
-      "siteUrl": "https://principia.blcklab.vercel.app/",
-      "artwork": "projects/artwork/principia.webp",
-      "screenshots": [
-        {
-          "src": "projects/principia/cover.webp",
-          "alt": "Principia documentation homepage",
-          "caption": "Principia documentation homepage"
-        }
-      ]
-    },
-    {
-      "symbol": "Wl",
-      "name": "Anyo World Loader",
-      "packageName": "anyo-world-loader",
-      "category": "World showcase",
-      "description": "A web experience for loading and exploring interactive 3D worlds built with Anyo.",
-      "tags": [
-        "Anyo",
-        "3D worlds",
-        "Web"
-      ],
-      "family": "Worlds",
-      "accent": "44 171 222",
-      "siteUrl": "https://anyo-world-loader.vercel.app/",
-      "artwork": "projects/artwork/anyo-world-loader.webp",
-      "screenshots": [
-        {
-          "src": "projects/anyo-world-loader/cover.webp",
-          "alt": "Aeternum Museum in Anyo World Loader (video frame)",
-          "caption": "Aeternum Museum in Anyo World Loader (video frame)"
-        }
-      ],
-      "video": {
-        "src": "projects/anyo-world-loader/demo.mp4",
-        "poster": "projects/anyo-world-loader/cover.webp",
         "cover": true,
         "fit": "contain"
       }
@@ -828,5 +828,10 @@
       "linkedin": "https://www.linkedin.com/in/avelurstinio/"
     }
   },
-  "catalogAuthority": "manifest"
+  "catalogAuthority": "manifest",
+  "runtimeDefaults": {
+    "lighting": {
+      "mode": "auto"
+    }
+  }
 }

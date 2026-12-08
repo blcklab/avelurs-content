@@ -40,7 +40,7 @@ I’m a computer scientist and software engineer with a focus on algorithms, sys
 
 ## Beyond the code
 ### Hobbies
-Stargazing, nature trips, and video games.
+Stargazing, nature trips, anime and video games.
 
 ### Favorite drink
 Coffee.
