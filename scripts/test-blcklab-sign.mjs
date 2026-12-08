@@ -36,5 +36,5 @@ test('one physical double-sided logo and two front-only interactive overlays wit
  assert.deepEqual(editor.position.slice(0,2),inside.position.slice(0,2));assert.deepEqual(editor.size,inside.size);
  assert.equal(w.entities.filter(e=>e.id.startsWith('blcklab-sign')).length,3);assert(!w.entities.some(e=>e.id==='blcklab-sign-interior-popup'||e.id==='blcklab-sign-inside'));
  for(const e of [editor,inside]){assert.equal(e.type,'web-surface');assert.equal(e.webSurface.presentation.side,'front');assert(e.webSurface.interaction.pointer);assert(e.webSurface.interaction.keyboard);assert.equal(e.webSurface.source.app,'blcklab-sign');assert.equal(e.webSurface.fallback.image,'./assets/images/blcklab-editor-transparent.png');assert(!e.interaction);}
- for(const e of [display,editor,inside]){assert(e.webSurface.presentation.transparent);assert.equal(e.webSurface.framePolicy.maxFps,24);const m=JSON.parse(await readFile(new URL(`web-surface/${e.webSurface.source.app}/web-surface.json`,root)));assert.equal(m.sharedState,'blcklab-lighting');assert(!m.shortcut);}
+ for(const e of [display,editor,inside]){assert(e.webSurface.presentation.transparent);assert.equal(e.webSurface.framePolicy.maxFps,12);const m=JSON.parse(await readFile(new URL(`web-surface/${e.webSurface.source.app}/web-surface.json`,root)));assert.equal(m.sharedState,'blcklab-lighting');assert(!m.shortcut);}
 });

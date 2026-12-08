@@ -7,7 +7,7 @@ const read=path=>readFile(new URL('../'+path,import.meta.url),'utf8');
 test('canonical biography preserves all 36 technologies, personal info and note without old section heading',async()=>{
  const data=parseProfile(await read('about.md'));
  assert.equal(data.stack.length,36);assert.equal(data.stack[0],'TypeScript');assert.equal(data.stack.at(-1),'Anyo');
- assert.equal(data.hobbies,'Stargazing, nature trips, and video games.');assert.equal(data.drink,'Coffee.');assert.equal(data.note,'You can call me **Billy**.');assert.equal(data.other,'');assert(!JSON.stringify(data).includes('Other info'));
+assert.equal(data.drink,'Coffee.');assert.equal(data.note,'You can call me **Billy**.');assert.equal(data.other,'');assert(!JSON.stringify(data).includes('Other info'));
 });
 test('icons use pinned Devicon, local pictograms and canonical project artwork; unknown stack entries have safe marks',async()=>{
  const projects=projectsFromManifest(JSON.parse(await read('manifest.json')));

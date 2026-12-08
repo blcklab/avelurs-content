@@ -1,7 +1,7 @@
 {
   "$schema": "https://anyo.blcklab.dev/schemas/world-0.9.schema.json",
   "version": "0.9",
-  "revision": 36,
+  "revision": 37,
   "metadata": {
     "id": "skuld-world",
     "title": "SKULD — Avelurs",
@@ -32,7 +32,7 @@
     },
     "shadows": {
       "enabled": true,
-      "mapSize": 2048,
+      "mapSize": 1024,
       "bias": 0.0008,
       "normalBias": 0.015,
       "softness": 1.5,
@@ -47,15 +47,15 @@
     },
     "imageQuality": {
       "dithering": true,
-      "maxAnisotropy": 8
+      "maxAnisotropy": 4
     },
     "sky": {
       "enabled": true,
       "stars": {
         "enabled": false
       },
-      "width": 1536,
-      "height": 768,
+      "width": 768,
+      "height": 384,
       "sunSize": 0.035,
       "sunIntensity": 0,
       "haze": 0.035,
@@ -4389,8 +4389,8 @@
         "presentation": {
           "type": "texture",
           "resolution": [
-            1920,
-            1080
+            1280,
+            720
           ],
           "fit": "contain",
           "side": "double",
@@ -5303,8 +5303,8 @@
         "presentation": {
           "type": "texture",
           "resolution": [
-            1280,
-            720
+            960,
+            540
           ],
           "fit": "contain",
           "side": "double",
@@ -8141,10 +8141,10 @@
           "seed": 421,
           "autoplay": true,
           "loop": true,
-          "maxParticles": 64,
+          "maxParticles": 32,
           "emission": {
-            "rate": 48,
-            "burst": 16
+            "rate": 29,
+            "burst": 10
           },
           "lifetime": {
             "min": 0.42,
@@ -8216,10 +8216,10 @@
           "seed": 422,
           "autoplay": true,
           "loop": true,
-          "maxParticles": 48,
+          "maxParticles": 24,
           "emission": {
-            "rate": 32,
-            "burst": 10
+            "rate": 19,
+            "burst": 6
           },
           "lifetime": {
             "min": 0.45,
@@ -8291,10 +8291,10 @@
           "seed": 423,
           "autoplay": true,
           "loop": true,
-          "maxParticles": 40,
+          "maxParticles": 20,
           "emission": {
-            "rate": 13,
-            "burst": 6
+            "rate": 8,
+            "burst": 4
           },
           "lifetime": {
             "min": 0.8,
@@ -8366,10 +8366,10 @@
           "seed": 424,
           "autoplay": true,
           "loop": true,
-          "maxParticles": 36,
+          "maxParticles": 18,
           "emission": {
-            "rate": 9,
-            "burst": 3
+            "rate": 5,
+            "burst": 2
           },
           "lifetime": {
             "min": 1.7,
@@ -8457,8 +8457,8 @@
         "presentation": {
           "type": "texture",
           "resolution": [
-            1536,
-            576
+            768,
+            288
           ],
           "fit": "contain",
           "side": "double",
@@ -8481,7 +8481,7 @@
         },
         "framePolicy": {
           "mode": "fixed-rate",
-          "maxFps": 24
+          "maxFps": 12
         }
       }
     },
@@ -8517,8 +8517,8 @@
         "presentation": {
           "type": "texture",
           "resolution": [
-            1536,
-            576
+            1152,
+            432
           ],
           "fit": "contain",
           "side": "front",
@@ -8541,7 +8541,7 @@
         },
         "framePolicy": {
           "mode": "fixed-rate",
-          "maxFps": 24
+          "maxFps": 12
         }
       }
     },
@@ -8577,8 +8577,8 @@
         "presentation": {
           "type": "texture",
           "resolution": [
-            1536,
-            576
+            1152,
+            432
           ],
           "fit": "contain",
           "side": "front",
@@ -8601,7 +8601,7 @@
         },
         "framePolicy": {
           "mode": "fixed-rate",
-          "maxFps": 24
+          "maxFps": 12
         }
       }
     },

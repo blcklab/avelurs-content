@@ -4,7 +4,7 @@
   "avatars": {
     "avelurs": {
       "name": "Avelurs",
-      "src": "../../projects/studio/c995a49f6613e7642c5ac61c49b3e4198effaf528066a924f3c652b575b62af8.vrm",
+      "src": "./avelurs-performance.vrm",
       "format": "vrm",
       "transform": {
         "autoFit": true,

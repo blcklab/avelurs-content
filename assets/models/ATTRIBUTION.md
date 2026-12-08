@@ -138,3 +138,7 @@ License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).
 Source: https://sketchfab.com/3d-models/ca36ab295f3141b6a669de822d11035d
 Files: `aircon.glb`.
 
+
+## Performance Edition modifications
+
+Embedded PNG/JPEG textures were downsampled in selected models; the realistic grass card population was reduced using deterministic spatial stratification while retaining source materials, UVs and bounds. All original licenses and attribution above continue to apply. See `../../docs/performance-edition.md`.
